@@ -36,7 +36,7 @@ def test_chunks_are_self_describing():
     gpu = [c for c in chunks if c.meta["key"] == "顯示晶片"]
     assert {c.meta["sku"] for c in gpu} == {"RTX 5090", "RTX 5080", "RTX 5070 Ti"}
     ports = [c for c in chunks if c.meta["key"] == "連接埠"]
-    assert len(ports) == 2  # split on Left side / Right side
+    assert len(ports) == 1
     assert any(c.meta["kind"] == "sku_diff" for c in chunks)
 
 

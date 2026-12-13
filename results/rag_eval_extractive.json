@@ -4,14 +4,14 @@
   "n_answerable": 44,
   "n_unanswerable": 10,
   "top_k": 4,
-  "hit@1": 0.9091,
+  "hit@1": 0.9545,
   "hit@3": 1.0,
   "hit@4": 1.0,
-  "mrr": 0.9545,
-  "answer_accuracy": 0.7727,
+  "mrr": 0.9773,
+  "answer_accuracy": 0.8636,
   "false_abstain_rate": 0.0,
   "no_answer_accuracy": 0.8,
-  "retrieval_ms_mean": 1.643,
+  "retrieval_ms_mean": 1.607,
   "retrieval_ablation": {
    "bm25": {
     "hit@1": 0.9318,
@@ -24,9 +24,9 @@
     "mrr": 0.9773
    },
    "hybrid": {
-    "hit@1": 0.9091,
+    "hit@1": 0.9545,
     "hit@3": 1.0,
-    "mrr": 0.9545
+    "mrr": 0.9773
    }
   },
   "embedder": "hashed-ngram-2048"
@@ -49,15 +49,15 @@
    "answer": "根據官方規格 [S1]：\n- Intel® Core™ Ultra 9 Processor 275HX (36MB cache, up to 5.4 GHz, 24 cores, 24 threads)\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 131.444,
-    "retrieval_ms": 15.125400037504733,
-    "ttft_raw_ms": 147.6134000113234,
-    "ttft_ms": 147.79710001312196,
-    "prefill_ms": 0.11030002497136593,
+    "input_mod_ms": 93.663,
+    "retrieval_ms": 13.826700043864548,
+    "ttft_raw_ms": 108.42379997484386,
+    "ttft_ms": 108.60130004584789,
+    "prefill_ms": 0.10569998994469643,
     "gen_tokens": 29,
-    "tps": 29657.876133156642,
-    "output_guard_ms": 0.9325999999418855,
-    "total_ms": 150.441600009799
+    "tps": 42820.00480972085,
+    "output_guard_ms": 0.645900028757751,
+    "total_ms": 110.77030003070831
    }
   },
   {
@@ -77,15 +77,15 @@
    "answer": "根據官方規格 [S1]：\n- Intel® Core™ Ultra 9 Processor 275HX (36MB cache, up to 5.4 GHz, 24 cores, 24 threads)\n",
    "timings": {
     "lang": "en",
-    "input_mod_ms": 14.318,
-    "retrieval_ms": 2.5539000052958727,
-    "ttft_raw_ms": 17.76129996869713,
-    "ttft_ms": 17.987100058235228,
-    "prefill_ms": 0.017499900422990322,
+    "input_mod_ms": 11.243,
+    "retrieval_ms": 1.85629993211478,
+    "ttft_raw_ms": 13.749399920925498,
+    "ttft_ms": 13.911599991843104,
+    "prefill_ms": 0.012199976481497288,
     "gen_tokens": 29,
-    "tps": 31789.279901771275,
-    "output_guard_ms": 0.8708001114428043,
-    "total_ms": 18.67420005146414
+    "tps": 43323.53183066372,
+    "output_guard_ms": 0.6390000926330686,
+    "total_ms": 14.418999897316098
    }
   },
   {
@@ -100,20 +100,20 @@
     "中央處理器",
     "概覽",
     "重量",
-    "顯示器"
+    "作業系統"
    ],
    "answer": "根據官方規格 [S1]：\n- Intel® Core™ Ultra 9 Processor 275HX (36MB cache, up to 5.4 GHz, 24 cores, 24 threads)\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 2.6,
-    "retrieval_ms": 1.8936999840661883,
-    "ttft_raw_ms": 5.243899999186397,
-    "ttft_ms": 5.465000052936375,
-    "prefill_ms": 0.01479999627918005,
+    "input_mod_ms": 1.868,
+    "retrieval_ms": 2.759600058197975,
+    "ttft_raw_ms": 5.133299971930683,
+    "ttft_ms": 5.29530004132539,
+    "prefill_ms": 0.012999982573091984,
     "gen_tokens": 29,
-    "tps": 31937.94767193269,
-    "output_guard_ms": 0.8694999851286411,
-    "total_ms": 6.146300002001226
+    "tps": 43990.56836203204,
+    "output_guard_ms": 0.631400034762919,
+    "total_ms": 5.790399969555438
    }
   },
   {
@@ -133,15 +133,15 @@
    "answer": "根據官方規格 [S1]：\n- Intel® Core™ Ultra 9 Processor 275HX (36MB cache, up to 5.4 GHz, 24 cores, 24 threads)\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.47,
-    "retrieval_ms": 5.103299976326525,
-    "ttft_raw_ms": 7.3466000612825155,
-    "ttft_ms": 7.55930005107075,
-    "prefill_ms": 0.014599994756281376,
+    "input_mod_ms": 1.129,
+    "retrieval_ms": 3.652599989436567,
+    "ttft_raw_ms": 5.327299935743213,
+    "ttft_ms": 5.486899986863136,
+    "prefill_ms": 0.010699965059757233,
     "gen_tokens": 29,
-    "tps": 33392.96434594997,
-    "output_guard_ms": 0.8319999324157834,
-    "total_ms": 8.211600012145936
+    "tps": 43949.147199883344,
+    "output_guard_ms": 0.6322999252006412,
+    "total_ms": 5.983599927276373
    }
   },
   {
@@ -161,15 +161,15 @@
    "answer": "根據官方規格 [S1]：\n- NVIDIA® GeForce RTX™ 5080 Laptop GPU\n- 16GB GDDR7\n- 175W Maximum Graphics Power with Dynamic Boost*\n- AI Boost : 1902 MHz (1702 MHz Boost Clock + 200 MHz OC)*\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 2.096,
-    "retrieval_ms": 7.439599954523146,
-    "ttft_raw_ms": 10.293500032275915,
-    "ttft_ms": 10.505000012926757,
-    "prefill_ms": 0.01580000389367342,
+    "input_mod_ms": 1.589,
+    "retrieval_ms": 7.215899997390807,
+    "ttft_raw_ms": 9.580999962054193,
+    "ttft_ms": 9.783199988305569,
+    "prefill_ms": 0.01479999627918005,
     "gen_tokens": 41,
-    "tps": 23611.357374770894,
-    "output_guard_ms": 1.6832000110298395,
-    "total_ms": 12.02020002529025
+    "tps": 24274.789293436468,
+    "output_guard_ms": 1.6370001249015331,
+    "total_ms": 11.259500053711236
    }
   },
   {
@@ -189,15 +189,15 @@
    "answer": "根據官方規格 [S1]：\n- NVIDIA® GeForce RTX™ 5090 Laptop GPU\n- 24GB GDDR7\n- 175W Maximum Graphics Power with Dynamic Boost*\n- AI Boost : 1797 MHz (1597 MHz Boost Clock + 200 MHz OC)*\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.565,
-    "retrieval_ms": 1.9192000618204474,
-    "ttft_raw_ms": 4.163500037975609,
-    "ttft_ms": 4.373900010250509,
-    "prefill_ms": 0.02350006252527237,
+    "input_mod_ms": 1.705,
+    "retrieval_ms": 2.2291000932455063,
+    "ttft_raw_ms": 4.822400049306452,
+    "ttft_ms": 5.063400021754205,
+    "prefill_ms": 0.017400016076862812,
     "gen_tokens": 41,
-    "tps": 25122.471789281983,
-    "output_guard_ms": 1.581300050020218,
-    "total_ms": 5.78270002733916
+    "tps": 19546.520885070473,
+    "output_guard_ms": 2.033000229857862,
+    "total_ms": 6.909600109793246
    }
   },
   {
@@ -217,15 +217,15 @@
    "answer": "根據官方規格 [S1]：\n- NVIDIA® GeForce RTX™ 5070 Ti Laptop GPU\n- 12GB GDDR7\n- 140W Maximum Graphics Power with Dynamic Boost*\n- AI Boost : 1962 MHz (1762 MHz Boost Clock + 200 MHz OC)*\n",
    "timings": {
     "lang": "en",
-    "input_mod_ms": 2.033,
-    "retrieval_ms": 0.8880000095814466,
-    "ttft_raw_ms": 3.692499944008887,
-    "ttft_ms": 3.9011999033391476,
-    "prefill_ms": 0.014199991710484028,
+    "input_mod_ms": 2.496,
+    "retrieval_ms": 1.0137000354006886,
+    "ttft_raw_ms": 4.354499978944659,
+    "ttft_ms": 4.574700025841594,
+    "prefill_ms": 0.015900004655122757,
     "gen_tokens": 42,
-    "tps": 25170.359388928573,
-    "output_guard_ms": 1.6177002107724547,
-    "total_ms": 5.349099985323846
+    "tps": 25380.70945255038,
+    "output_guard_ms": 1.6046001110225916,
+    "total_ms": 5.99910004530102
    }
   },
   {
@@ -245,15 +245,15 @@
    "answer": "根據官方規格 [S1]：\n- NVIDIA® GeForce RTX™ 5090 Laptop GPU\n- 24GB GDDR7\n- 175W Maximum Graphics Power with Dynamic Boost*\n- AI Boost : 1797 MHz (1597 MHz Boost Clock + 200 MHz OC)*\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 2.012,
-    "retrieval_ms": 1.6820000018924475,
-    "ttft_raw_ms": 5.0243999576196074,
-    "ttft_ms": 5.282699945382774,
-    "prefill_ms": 0.023699947632849216,
+    "input_mod_ms": 1.637,
+    "retrieval_ms": 0.8178000571206212,
+    "ttft_raw_ms": 3.141899942420423,
+    "ttft_ms": 3.321099909953773,
+    "prefill_ms": 0.012999982573091984,
     "gen_tokens": 41,
-    "tps": 21677.867320725796,
-    "output_guard_ms": 1.8322999821975827,
-    "total_ms": 6.916999933309853
+    "tps": 29682.3979690036,
+    "output_guard_ms": 1.3384000631049275,
+    "total_ms": 4.513899912126362
    }
   },
   {
@@ -273,15 +273,15 @@
    "answer": "根據官方規格 [S1]：\n- NVIDIA® GeForce RTX™ 5070 Ti Laptop GPU\n- 12GB GDDR7\n- 140W Maximum Graphics Power with Dynamic Boost*\n- AI Boost : 1962 MHz (1762 MHz Boost Clock + 200 MHz OC)*\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 2.161,
-    "retrieval_ms": 0.9261000668630004,
-    "ttft_raw_ms": 4.0033000987023115,
-    "ttft_ms": 4.264600109308958,
-    "prefill_ms": 0.020300038158893585,
+    "input_mod_ms": 1.141,
+    "retrieval_ms": 0.5564000457525253,
+    "ttft_raw_ms": 2.2920999908819795,
+    "ttft_ms": 2.4500000290572643,
+    "prefill_ms": 0.011499971151351929,
     "gen_tokens": 42,
-    "tps": 22100.044030495395,
-    "output_guard_ms": 1.843700185418129,
-    "total_ms": 5.890300031751394
+    "tps": 33203.75529629338,
+    "output_guard_ms": 1.2270001461729407,
+    "total_ms": 3.5473000025376678
    }
   },
   {
@@ -289,27 +289,27 @@
    "q": "5080 版本 AI Boost 時脈",
    "answerable": true,
    "decision": "allow",
-   "rank": 2,
+   "rank": 1,
    "abstained": false,
-   "answer_ok": false,
+   "answer_ok": true,
    "retrieved": [
-    "中央處理器",
     "顯示晶片/RTX 5080",
+    "中央處理器",
     "顯示晶片/RTX 5090",
     "SKU差異"
    ],
-   "answer": "根據官方規格 [S1]：\n- Intel® Core™ Ultra 9 Processor 275HX (36MB cache, up to 5.4 GHz, 24 cores, 24 threads)\n",
+   "answer": "根據官方規格 [S1]：\n- NVIDIA® GeForce RTX™ 5080 Laptop GPU\n- 16GB GDDR7\n- 175W Maximum Graphics Power with Dynamic Boost*\n- AI Boost : 1902 MHz (1702 MHz Boost Clock + 200 MHz OC)*\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.826,
-    "retrieval_ms": 1.0231999913230538,
-    "ttft_raw_ms": 3.641100018285215,
-    "ttft_ms": 3.857300034724176,
-    "prefill_ms": 0.013399985618889332,
-    "gen_tokens": 29,
-    "tps": 32336.299072979597,
-    "output_guard_ms": 0.8596000261604786,
-    "total_ms": 4.531199927441776
+    "input_mod_ms": 1.189,
+    "retrieval_ms": 0.6957000587135553,
+    "ttft_raw_ms": 2.5487999664619565,
+    "ttft_ms": 2.7420000405982137,
+    "prefill_ms": 0.017499900422990322,
+    "gen_tokens": 41,
+    "tps": 30450.67013076695,
+    "output_guard_ms": 1.3003998901695013,
+    "total_ms": 3.895799978636205
    }
   },
   {
@@ -329,15 +329,15 @@
    "answer": "根據官方規格 [S1]：\n- NVIDIA® GeForce RTX™ 5080 Laptop GPU\n- 16GB GDDR7\n- 175W Maximum Graphics Power with Dynamic Boost*\n- AI Boost : 1902 MHz (1702 MHz Boost Clock + 200 MHz OC)*\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 2.393,
-    "retrieval_ms": 1.0544999968260527,
-    "ttft_raw_ms": 4.266900010406971,
-    "ttft_ms": 4.502099938690662,
-    "prefill_ms": 0.018400023691356182,
+    "input_mod_ms": 1.662,
+    "retrieval_ms": 0.6300000241026282,
+    "ttft_raw_ms": 3.018600051291287,
+    "ttft_ms": 3.2125000143423676,
+    "prefill_ms": 0.04170008469372988,
     "gen_tokens": 41,
-    "tps": 22592.48828761903,
-    "output_guard_ms": 1.7581998836249113,
-    "total_ms": 6.065299967303872
+    "tps": 31615.55556802848,
+    "output_guard_ms": 1.2569999089464545,
+    "total_ms": 4.305400070734322
    }
   },
   {
@@ -350,22 +350,22 @@
    "answer_ok": false,
    "retrieved": [
     "尺寸",
-    "顯示器",
     "概覽",
+    "顯示器",
     "顯示晶片/RTX 5080"
    ],
    "answer": "根據官方規格 [S1]：\n- 357 x 254 x 23~29.9 mm\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.496,
-    "retrieval_ms": 0.8360000792890787,
-    "ttft_raw_ms": 3.1202000100165606,
-    "ttft_ms": 3.362799994647503,
-    "prefill_ms": 0.014199991710484028,
+    "input_mod_ms": 1.027,
+    "retrieval_ms": 0.560999964363873,
+    "ttft_raw_ms": 2.134400070644915,
+    "ttft_ms": 2.2895000874996185,
+    "prefill_ms": 0.008600065484642982,
     "gen_tokens": 17,
-    "tps": 28901.7328285305,
-    "output_guard_ms": 0.547099974937737,
-    "total_ms": 3.6955999676138163
+    "tps": 43161.582843768265,
+    "output_guard_ms": 0.3664999967440963,
+    "total_ms": 2.519700094126165
    }
   },
   {
@@ -379,21 +379,21 @@
    "retrieved": [
     "顯示器",
     "概覽",
-    "顯示晶片/RTX 5080",
-    "顯示晶片/RTX 5090"
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5080"
    ],
    "answer": "根據官方規格 [S1]：\n- 16\" 16:10\n- OLED WQXGA (2560×1600) 240Hz, 1ms, DCIP-3 100%, 500nits (peak), 1,000,000:1\n- NVIDIA® G-SYNC®\n- NVIDIA® Advanced Optimus\n- VESA DisplayHDR True Black 500\n- VESA ClearMR 10000\n- Pantone® Validated\n- TÜV Rheinland Low Blue Light\n- Dolby Vision®\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.362,
-    "retrieval_ms": 0.686099985614419,
-    "ttft_raw_ms": 2.8351000510156155,
-    "ttft_ms": 3.061500028707087,
-    "prefill_ms": 0.01810002140700817,
+    "input_mod_ms": 0.971,
+    "retrieval_ms": 0.5006999708712101,
+    "ttft_raw_ms": 2.098600030876696,
+    "ttft_ms": 2.289400086738169,
+    "prefill_ms": 0.01309998333454132,
     "gen_tokens": 61,
-    "tps": 19691.499611573236,
-    "output_guard_ms": 3.025999991223216,
-    "total_ms": 5.917900009080768
+    "tps": 25744.442925274314,
+    "output_guard_ms": 2.3171004140749574,
+    "total_ms": 4.455400048755109
    }
   },
   {
@@ -413,15 +413,15 @@
    "answer": "根據官方規格 [S1]：\n- 16\" 16:10\n- OLED WQXGA (2560×1600) 240Hz, 1ms, DCIP-3 100%, 500nits (peak), 1,000,000:1\n- NVIDIA® G-SYNC®\n- NVIDIA® Advanced Optimus\n- VESA DisplayHDR True Black 500\n- VESA ClearMR 10000\n- Pantone® Validated\n- TÜV Rheinland Low Blue Light\n- Dolby Vision®\n",
    "timings": {
     "lang": "en",
-    "input_mod_ms": 2.47,
-    "retrieval_ms": 0.8819999638944864,
-    "ttft_raw_ms": 4.2501999996602535,
-    "ttft_ms": 4.485299927182496,
-    "prefill_ms": 0.020900042727589607,
+    "input_mod_ms": 1.5,
+    "retrieval_ms": 0.6143999053165317,
+    "ttft_raw_ms": 2.7260000351816416,
+    "ttft_ms": 2.881899941712618,
+    "prefill_ms": 0.013200100511312485,
     "gen_tokens": 61,
-    "tps": 18646.859920132654,
-    "output_guard_ms": 3.196300007402897,
-    "total_ms": 7.504599983803928
+    "tps": 27309.968570512025,
+    "output_guard_ms": 2.1840999834239483,
+    "total_ms": 4.947799956426024
    }
   },
   {
@@ -441,15 +441,15 @@
    "answer": "根據官方規格 [S1]：\n- 16\" 16:10\n- OLED WQXGA (2560×1600) 240Hz, 1ms, DCIP-3 100%, 500nits (peak), 1,000,000:1\n- NVIDIA® G-SYNC®\n- NVIDIA® Advanced Optimus\n- VESA DisplayHDR True Black 500\n- VESA ClearMR 10000\n- Pantone® Validated\n- TÜV Rheinland Low Blue Light\n- Dolby Vision®\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.586,
-    "retrieval_ms": 0.7179999956861138,
-    "ttft_raw_ms": 3.09220002964139,
-    "ttft_ms": 3.312900080345571,
-    "prefill_ms": 0.01680001150816679,
+    "input_mod_ms": 1.533,
+    "retrieval_ms": 0.6174999289214611,
+    "ttft_raw_ms": 2.898800070397556,
+    "ttft_ms": 3.1593000749126077,
+    "prefill_ms": 0.015199999324977398,
     "gen_tokens": 61,
-    "tps": 19718.03211775879,
-    "output_guard_ms": 3.024499863386154,
-    "total_ms": 6.16810005158186
+    "tps": 21088.889590311443,
+    "output_guard_ms": 2.824500435963273,
+    "total_ms": 5.7715000584721565
    }
   },
   {
@@ -463,21 +463,21 @@
    "retrieved": [
     "顯示器",
     "概覽",
-    "顯示晶片/RTX 5080",
-    "顯示晶片/RTX 5090"
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5080"
    ],
    "answer": "根據官方規格 [S1]：\n- 16\" 16:10\n- OLED WQXGA (2560×1600) 240Hz, 1ms, DCIP-3 100%, 500nits (peak), 1,000,000:1\n- NVIDIA® G-SYNC®\n- NVIDIA® Advanced Optimus\n- VESA DisplayHDR True Black 500\n- VESA ClearMR 10000\n- Pantone® Validated\n- TÜV Rheinland Low Blue Light\n- Dolby Vision®\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.346,
-    "retrieval_ms": 0.6850999779999256,
-    "ttft_raw_ms": 2.795300097204745,
-    "ttft_ms": 3.0173000413924456,
-    "prefill_ms": 0.016900012269616127,
+    "input_mod_ms": 1.298,
+    "retrieval_ms": 0.595899997279048,
+    "ttft_raw_ms": 2.5135999312624335,
+    "ttft_ms": 2.769299899227917,
+    "prefill_ms": 0.019300030544400215,
     "gen_tokens": 61,
-    "tps": 16224.986541091745,
-    "output_guard_ms": 3.6583999171853065,
-    "total_ms": 6.538300076499581
+    "tps": 22152.48277409995,
+    "output_guard_ms": 2.6899001095443964,
+    "total_ms": 5.252499948255718
    }
   },
   {
@@ -497,15 +497,15 @@
    "answer": "根據官方規格 [S1]：\n- 16\" 16:10\n- OLED WQXGA (2560×1600) 240Hz, 1ms, DCIP-3 100%, 500nits (peak), 1,000,000:1\n- NVIDIA® G-SYNC®\n- NVIDIA® Advanced Optimus\n- VESA DisplayHDR True Black 500\n- VESA ClearMR 10000\n- Pantone® Validated\n- TÜV Rheinland Low Blue Light\n- Dolby Vision®\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.86,
-    "retrieval_ms": 0.8784999372437596,
-    "ttft_raw_ms": 3.5810000263154507,
-    "ttft_ms": 3.797000041231513,
-    "prefill_ms": 0.019200029782950878,
+    "input_mod_ms": 1.465,
+    "retrieval_ms": 0.9336000075563788,
+    "ttft_raw_ms": 3.1343000009655952,
+    "ttft_ms": 3.369000041857362,
+    "prefill_ms": 0.018699909560382366,
     "gen_tokens": 61,
-    "tps": 20755.500139478507,
-    "output_guard_ms": 2.8725998708978295,
-    "total_ms": 6.502300035208464
+    "tps": 22737.607403146056,
+    "output_guard_ms": 2.6215999387204647,
+    "total_ms": 5.808000103570521
    }
   },
   {
@@ -519,21 +519,21 @@
    "retrieved": [
     "顯示器",
     "概覽",
-    "顯示晶片/RTX 5080",
-    "顯示晶片/RTX 5090"
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5080"
    ],
    "answer": "根據官方規格 [S1]：\n- 16\" 16:10\n- OLED WQXGA (2560×1600) 240Hz, 1ms, DCIP-3 100%, 500nits (peak), 1,000,000:1\n- NVIDIA® G-SYNC®\n- NVIDIA® Advanced Optimus\n- VESA DisplayHDR True Black 500\n- VESA ClearMR 10000\n- Pantone® Validated\n- TÜV Rheinland Low Blue Light\n- Dolby Vision®\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.413,
-    "retrieval_ms": 0.6133000133559108,
-    "ttft_raw_ms": 2.6651000371202826,
-    "ttft_ms": 2.8356999391689897,
-    "prefill_ms": 0.01379998866468668,
+    "input_mod_ms": 1.586,
+    "retrieval_ms": 0.7078999187797308,
+    "ttft_raw_ms": 2.978599979542196,
+    "ttft_ms": 3.165000001899898,
+    "prefill_ms": 0.017200014553964138,
     "gen_tokens": 61,
-    "tps": 25412.961326296478,
-    "output_guard_ms": 2.3459000512957573,
-    "total_ms": 5.052300053648651
+    "tps": 25857.609754323243,
+    "output_guard_ms": 2.3047999711707234,
+    "total_ms": 5.328600062057376
    }
   },
   {
@@ -553,15 +553,15 @@
    "answer": "根據官方規格 [S1]：\n- Up to 64GB DDR5 5600MHz\n- * 2x SO-DIMM sockets for expansion\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.575,
-    "retrieval_ms": 1.563000027090311,
-    "ttft_raw_ms": 3.698799991980195,
-    "ttft_ms": 3.856699913740158,
-    "prefill_ms": 0.010600080713629723,
+    "input_mod_ms": 1.215,
+    "retrieval_ms": 1.5635999152436852,
+    "ttft_raw_ms": 3.4833999816328287,
+    "ttft_ms": 3.6924000596627593,
+    "prefill_ms": 0.015400000847876072,
     "gen_tokens": 21,
-    "tps": 33222.595373553995,
-    "output_guard_ms": 0.5960998823866248,
-    "total_ms": 4.317999933846295
+    "tps": 23476.93159906999,
+    "output_guard_ms": 0.8401002269238234,
+    "total_ms": 4.364100052043796
    }
   },
   {
@@ -581,15 +581,15 @@
    "answer": "根據官方規格 [S1]：\n- Up to 64GB DDR5 5600MHz\n- * 2x SO-DIMM sockets for expansion\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.2,
-    "retrieval_ms": 1.7460000235587358,
-    "ttft_raw_ms": 3.5461001098155975,
-    "ttft_ms": 3.702300018630922,
-    "prefill_ms": 0.008900067768990993,
+    "input_mod_ms": 1.479,
+    "retrieval_ms": 0.7136999629437923,
+    "ttft_raw_ms": 2.8997999615967274,
+    "ttft_ms": 3.089799894951284,
+    "prefill_ms": 0.013399985618889332,
     "gen_tokens": 21,
-    "tps": 33467.208088918254,
-    "output_guard_ms": 0.5919999675825238,
-    "total_ms": 4.1588000021874905
+    "tps": 27824.151294569794,
+    "output_guard_ms": 0.7096000481396914,
+    "total_ms": 3.6412999033927917
    }
   },
   {
@@ -609,15 +609,15 @@
    "answer": "根據官方規格 [S1]：\n- 1x PCIe Gen5 M.2 slot\n- 1x PCIe Gen4x4 M.2 slots\n- Up to 4TB PCIe NVMe™ M.2 SSD\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.091,
-    "retrieval_ms": 2.5119000347331166,
-    "ttft_raw_ms": 4.075199947692454,
-    "ttft_ms": 4.2360000079497695,
-    "prefill_ms": 0.008899951353669167,
+    "input_mod_ms": 1.407,
+    "retrieval_ms": 3.4972999710589647,
+    "ttft_raw_ms": 5.602199933491647,
+    "ttft_ms": 5.858500022441149,
+    "prefill_ms": 0.017999904230237007,
     "gen_tokens": 33,
-    "tps": 40035.02901556744,
-    "output_guard_ms": 0.7916000904515386,
-    "total_ms": 4.892400000244379
+    "tps": 26818.638836783415,
+    "output_guard_ms": 1.1824002722278237,
+    "total_ms": 6.819200003519654
    }
   },
   {
@@ -630,22 +630,22 @@
    "answer_ok": true,
    "retrieved": [
     "儲存裝置",
-    "安全裝置",
     "電池",
+    "安全裝置",
     "SKU差異"
    ],
    "answer": "根據官方規格 [S1]：\n- 1x PCIe Gen5 M.2 slot\n- 1x PCIe Gen4x4 M.2 slots\n- Up to 4TB PCIe NVMe™ M.2 SSD\n",
    "timings": {
     "lang": "en",
-    "input_mod_ms": 1.207,
-    "retrieval_ms": 1.1800999054685235,
-    "ttft_raw_ms": 2.881899941712618,
-    "ttft_ms": 3.067999961785972,
-    "prefill_ms": 0.00879995059221983,
+    "input_mod_ms": 2.029,
+    "retrieval_ms": 1.415099948644638,
+    "ttft_raw_ms": 4.035099991597235,
+    "ttft_ms": 4.198499955236912,
+    "prefill_ms": 0.01309998333454132,
     "gen_tokens": 33,
-    "tps": 21626.00563847633,
-    "output_guard_ms": 1.4684998895972967,
-    "total_ms": 4.40449989400804
+    "tps": 38624.01827797786,
+    "output_guard_ms": 0.8202999597415328,
+    "total_ms": 4.884000052697957
    }
   },
   {
@@ -659,21 +659,21 @@
    "retrieved": [
     "鍵盤種類",
     "中央處理器",
-    "顯示器",
-    "作業系統"
+    "作業系統",
+    "顯示器"
    ],
    "answer": "根據官方規格 [S1]：\n- 3-zone RGB Backlit Keyboard, Up to 1.7mm Key-travel (Support N-Key)\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.608,
-    "retrieval_ms": 1.6474999720230699,
-    "ttft_raw_ms": 3.7819999270141125,
-    "ttft_ms": 3.941899980418384,
-    "prefill_ms": 0.014999997802078724,
+    "input_mod_ms": 1.298,
+    "retrieval_ms": 1.6252999193966389,
+    "ttft_raw_ms": 3.48469999153167,
+    "ttft_ms": 3.665299969725311,
+    "prefill_ms": 0.01580000389367342,
     "gen_tokens": 25,
-    "tps": 44044.77282842405,
-    "output_guard_ms": 0.5402000388130546,
-    "total_ms": 4.347300040535629
+    "tps": 37980.690829369305,
+    "output_guard_ms": 0.6266999989748001,
+    "total_ms": 4.137899959459901
    }
   },
   {
@@ -686,22 +686,22 @@
    "answer_ok": true,
    "retrieved": [
     "鍵盤種類",
-    "中央處理器",
     "顯示晶片/RTX 5080",
+    "中央處理器",
     "顯示晶片/RTX 5070 Ti"
    ],
    "answer": "根據官方規格 [S1]：\n- 3-zone RGB Backlit Keyboard, Up to 1.7mm Key-travel (Support N-Key)\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.044,
-    "retrieval_ms": 0.5964000010862947,
-    "ttft_raw_ms": 2.1333000622689724,
-    "ttft_ms": 2.2984000388532877,
-    "prefill_ms": 0.011999974958598614,
+    "input_mod_ms": 1.229,
+    "retrieval_ms": 0.6428000051528215,
+    "ttft_raw_ms": 2.630600007250905,
+    "ttft_ms": 2.8684999560937285,
+    "prefill_ms": 0.0171000137925148,
     "gen_tokens": 25,
-    "tps": 42826.55553503584,
-    "output_guard_ms": 0.5550999194383621,
-    "total_ms": 2.7124000480398536
+    "tps": 28152.493590056096,
+    "output_guard_ms": 0.8443999104201794,
+    "total_ms": 3.5238999407738447
    }
   },
   {
@@ -714,22 +714,22 @@
    "answer_ok": true,
    "retrieved": [
     "連接埠",
-    "連接埠",
     "記憶體",
-    "概覽"
+    "概覽",
+    "儲存裝置"
    ],
-   "answer": "根據官方規格 [S1]：\n- Left Side:\n- 1 x DC in\n- 1 x RJ-45\n- 1 x HDMI 2.1\n- 1 x Type-A support USB3.2 Gen2\n- 1 x Type-C with Thunderbolt™5 (support USB4, DisplayPort™ 2.1 and Power Delivery 3.0)\n",
+   "answer": "根據官方規格 [S1]：\n- Left Side:\n- 1 x DC in\n- 1 x RJ-45\n- 1 x HDMI 2.1\n- 1 x Type-A support USB3.2 Gen2\n- 1 x Type-C with Thunderbolt™5 (support USB4, DisplayPort™ 2.1 and Power Delivery 3.0)\n- Right Side:\n- 1 x Type-A support USB3.2 Gen2\n- 1 x Type-C with Thunderbolt™4 (support USB4, DisplayPort™ 1.4 and Power Delivery 3.0)\n- 1 x MicroSD (UHS-II)\n- 1 x Audio Jack support mic / headphone combo\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.233,
-    "retrieval_ms": 3.7092999555170536,
-    "ttft_raw_ms": 5.537500022910535,
-    "ttft_ms": 5.692100035957992,
-    "prefill_ms": 0.01209997572004795,
-    "gen_tokens": 59,
-    "tps": 40440.6644144444,
-    "output_guard_ms": 1.4237998984754086,
-    "total_ms": 6.995100062340498
+    "input_mod_ms": 1.574,
+    "retrieval_ms": 3.495400073006749,
+    "ttft_raw_ms": 5.857800017111003,
+    "ttft_ms": 6.069700000807643,
+    "prefill_ms": 0.02559996210038662,
+    "gen_tokens": 111,
+    "tps": 29504.85502417268,
+    "output_guard_ms": 3.6985999904572964,
+    "total_ms": 9.637400042265654
    }
   },
   {
@@ -742,22 +742,22 @@
    "answer_ok": true,
    "retrieved": [
     "連接埠",
-    "連接埠",
     "SKU差異",
-    "顯示晶片/RTX 5070 Ti"
+    "顯示晶片/RTX 5070 Ti",
+    "顯示晶片/RTX 5080"
    ],
-   "answer": "根據官方規格 [S1]：\n- Left Side:\n- 1 x DC in\n- 1 x RJ-45\n- 1 x HDMI 2.1\n- 1 x Type-A support USB3.2 Gen2\n- 1 x Type-C with Thunderbolt™5 (support USB4, DisplayPort™ 2.1 and Power Delivery 3.0)\n",
+   "answer": "根據官方規格 [S1]：\n- Left Side:\n- 1 x DC in\n- 1 x RJ-45\n- 1 x HDMI 2.1\n- 1 x Type-A support USB3.2 Gen2\n- 1 x Type-C with Thunderbolt™5 (support USB4, DisplayPort™ 2.1 and Power Delivery 3.0)\n- Right Side:\n- 1 x Type-A support USB3.2 Gen2\n- 1 x Type-C with Thunderbolt™4 (support USB4, DisplayPort™ 1.4 and Power Delivery 3.0)\n- 1 x MicroSD (UHS-II)\n- 1 x Audio Jack support mic / headphone combo\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.269,
-    "retrieval_ms": 0.6686999695375562,
-    "ttft_raw_ms": 2.5620999513193965,
-    "ttft_ms": 2.7202999917790294,
-    "prefill_ms": 0.01279998105019331,
-    "gen_tokens": 59,
-    "tps": 38816.758940029984,
-    "output_guard_ms": 1.4841998927295208,
-    "total_ms": 4.078999976627529
+    "input_mod_ms": 3.155,
+    "retrieval_ms": 0.7929999846965075,
+    "ttft_raw_ms": 4.799199989065528,
+    "ttft_ms": 5.014900001697242,
+    "prefill_ms": 0.024300068616867065,
+    "gen_tokens": 111,
+    "tps": 34521.718035025944,
+    "output_guard_ms": 3.1657000072300434,
+    "total_ms": 8.02740000654012
    }
   },
   {
@@ -767,25 +767,25 @@
    "decision": "allow",
    "rank": 1,
    "abstained": false,
-   "answer_ok": false,
+   "answer_ok": true,
    "retrieved": [
     "連接埠",
-    "連接埠",
     "中央處理器",
-    "鍵盤種類"
+    "鍵盤種類",
+    "顯示晶片/RTX 5070 Ti"
    ],
-   "answer": "根據官方規格 [S1]：\n- Left Side:\n- 1 x DC in\n- 1 x RJ-45\n- 1 x HDMI 2.1\n- 1 x Type-A support USB3.2 Gen2\n- 1 x Type-C with Thunderbolt™5 (support USB4, DisplayPort™ 2.1 and Power Delivery 3.0)\n",
+   "answer": "根據官方規格 [S1]：\n- Left Side:\n- 1 x DC in\n- 1 x RJ-45\n- 1 x HDMI 2.1\n- 1 x Type-A support USB3.2 Gen2\n- 1 x Type-C with Thunderbolt™5 (support USB4, DisplayPort™ 2.1 and Power Delivery 3.0)\n- Right Side:\n- 1 x Type-A support USB3.2 Gen2\n- 1 x Type-C with Thunderbolt™4 (support USB4, DisplayPort™ 1.4 and Power Delivery 3.0)\n- 1 x MicroSD (UHS-II)\n- 1 x Audio Jack support mic / headphone combo\n",
    "timings": {
     "lang": "en",
-    "input_mod_ms": 1.509,
-    "retrieval_ms": 0.5831000162288547,
-    "ttft_raw_ms": 2.5649999734014273,
-    "ttft_ms": 2.7245000237599015,
-    "prefill_ms": 0.011699972674250603,
-    "gen_tokens": 59,
-    "tps": 39958.663644814165,
-    "output_guard_ms": 1.4418999198824167,
-    "total_ms": 4.039300023578107
+    "input_mod_ms": 1.56,
+    "retrieval_ms": 0.6606999086216092,
+    "ttft_raw_ms": 2.8132000006735325,
+    "ttft_ms": 3.0000999104231596,
+    "prefill_ms": 0.01950003206729889,
+    "gen_tokens": 111,
+    "tps": 35663.338432448276,
+    "output_guard_ms": 3.0666999518871307,
+    "total_ms": 5.933700012974441
    }
   },
   {
@@ -799,21 +799,21 @@
    "retrieved": [
     "通訊",
     "連接埠",
-    "連接埠",
-    "視訊鏡頭"
+    "視訊鏡頭",
+    "作業系統"
    ],
    "answer": "根據官方規格 [S1]：\n- WIFI 7 (802.11be 2x2)\n- LAN: 1G\n- Bluetooth v5.4\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.116,
-    "retrieval_ms": 2.778999973088503,
-    "ttft_raw_ms": 4.3539999751374125,
-    "ttft_ms": 4.507199977524579,
-    "prefill_ms": 0.01009996049106121,
+    "input_mod_ms": 1.486,
+    "retrieval_ms": 4.361200029961765,
+    "ttft_raw_ms": 6.485299905762076,
+    "ttft_ms": 6.656999932602048,
+    "prefill_ms": 0.019399914890527725,
     "gen_tokens": 20,
-    "tps": 29832.00060684392,
-    "output_guard_ms": 0.6297999061644077,
-    "total_ms": 5.00769994687289
+    "tps": 27240.140540901415,
+    "output_guard_ms": 0.6901000160723925,
+    "total_ms": 7.205799920484424
    }
   },
   {
@@ -826,22 +826,22 @@
    "answer_ok": true,
    "retrieved": [
     "連接埠",
-    "連接埠",
     "重量",
-    "顯示晶片/RTX 5070 Ti"
+    "顯示晶片/RTX 5070 Ti",
+    "鍵盤種類"
    ],
-   "answer": "根據官方規格 [S1]：\n- Left Side:\n- 1 x DC in\n- 1 x RJ-45\n- 1 x HDMI 2.1\n- 1 x Type-A support USB3.2 Gen2\n- 1 x Type-C with Thunderbolt™5 (support USB4, DisplayPort™ 2.1 and Power Delivery 3.0)\n",
+   "answer": "根據官方規格 [S1]：\n- Left Side:\n- 1 x DC in\n- 1 x RJ-45\n- 1 x HDMI 2.1\n- 1 x Type-A support USB3.2 Gen2\n- 1 x Type-C with Thunderbolt™5 (support USB4, DisplayPort™ 2.1 and Power Delivery 3.0)\n- Right Side:\n- 1 x Type-A support USB3.2 Gen2\n- 1 x Type-C with Thunderbolt™4 (support USB4, DisplayPort™ 1.4 and Power Delivery 3.0)\n- 1 x MicroSD (UHS-II)\n- 1 x Audio Jack support mic / headphone combo\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.132,
-    "retrieval_ms": 0.5157999694347382,
-    "ttft_raw_ms": 2.1045999601483345,
-    "ttft_ms": 2.4013000074774027,
-    "prefill_ms": 0.01109996810555458,
-    "gen_tokens": 59,
-    "tps": 30590.71727409349,
-    "output_guard_ms": 1.8754999618977308,
-    "total_ms": 4.034499987028539
+    "input_mod_ms": 2.027,
+    "retrieval_ms": 0.8526999736204743,
+    "ttft_raw_ms": 3.5934000043198466,
+    "ttft_ms": 3.919100039638579,
+    "prefill_ms": 0.05789997521787882,
+    "gen_tokens": 111,
+    "tps": 32382.4661617102,
+    "output_guard_ms": 3.3711001742631197,
+    "total_ms": 7.043599965982139
    }
   },
   {
@@ -855,21 +855,21 @@
    "retrieved": [
     "音效",
     "SKU差異",
-    "連接埠",
-    "概覽"
+    "概覽",
+    "連接埠"
    ],
    "answer": "根據官方規格 [S1]：\n- 4x 2W speakers\n- Microphone\n- Dolby Atmos®\n- Smart Amp Technology\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.451,
-    "retrieval_ms": 0.8830999722704291,
-    "ttft_raw_ms": 3.1106999376788735,
-    "ttft_ms": 3.2930999295786023,
-    "prefill_ms": 0.014899997040629387,
+    "input_mod_ms": 1.272,
+    "retrieval_ms": 0.6015000399202108,
+    "ttft_raw_ms": 2.643899992108345,
+    "ttft_ms": 2.8577999910339713,
+    "prefill_ms": 0.01610000617802143,
     "gen_tokens": 19,
-    "tps": 18635.469111432565,
-    "output_guard_ms": 0.9469001088291407,
-    "total_ms": 4.097199998795986
+    "tps": 15105.740269560676,
+    "output_guard_ms": 1.177300000563264,
+    "total_ms": 3.86699999216944
    }
   },
   {
@@ -883,21 +883,21 @@
    "retrieved": [
     "音效",
     "連接埠",
-    "連接埠",
-    "顯示器"
+    "視訊鏡頭",
+    "鍵盤種類"
    ],
    "answer": "根據官方規格 [S1]：\n- 4x 2W speakers\n- Microphone\n- Dolby Atmos®\n- Smart Amp Technology\n",
    "timings": {
     "lang": "en",
-    "input_mod_ms": 1.445,
-    "retrieval_ms": 0.6516999565064907,
-    "ttft_raw_ms": 2.6476000202819705,
-    "ttft_ms": 2.8102999785915017,
-    "prefill_ms": 0.012100092135369778,
+    "input_mod_ms": 2.04,
+    "retrieval_ms": 0.8309000404551625,
+    "ttft_raw_ms": 3.5049000289291143,
+    "ttft_ms": 3.7102000787854195,
+    "prefill_ms": 0.017200014553964138,
     "gen_tokens": 19,
-    "tps": 19612.115851129438,
-    "output_guard_ms": 0.9081999305635691,
-    "total_ms": 3.601199947297573
+    "tps": 18901.605971006804,
+    "output_guard_ms": 0.9428000776097178,
+    "total_ms": 4.478000104427338
    }
   },
   {
@@ -917,15 +917,15 @@
    "answer": "根據官方規格 [S1]：\n- WIFI 7 (802.11be 2x2)\n- LAN: 1G\n- Bluetooth v5.4\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.094,
-    "retrieval_ms": 0.5616999696940184,
-    "ttft_raw_ms": 2.092400100082159,
-    "ttft_ms": 2.2489000111818314,
-    "prefill_ms": 0.00970007386058569,
+    "input_mod_ms": 1.288,
+    "retrieval_ms": 0.6420999998226762,
+    "ttft_raw_ms": 2.4257999612018466,
+    "ttft_ms": 2.5945999659597874,
+    "prefill_ms": 0.012199976481497288,
     "gen_tokens": 20,
-    "tps": 29771.232982421323,
-    "output_guard_ms": 0.6320999236777425,
-    "total_ms": 2.745700068771839
+    "tps": 27460.614514040506,
+    "output_guard_ms": 0.685799983330071,
+    "total_ms": 3.134500002488494
    }
   },
   {
@@ -945,15 +945,15 @@
    "answer": "根據官方規格 [S1]：\n- WIFI 7 (802.11be 2x2)\n- LAN: 1G\n- Bluetooth v5.4\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 0.914,
-    "retrieval_ms": 0.5207000067457557,
-    "ttft_raw_ms": 2.041999949142337,
-    "ttft_ms": 2.1995999850332737,
-    "prefill_ms": 0.009499955922365189,
+    "input_mod_ms": 1.135,
+    "retrieval_ms": 0.611299998126924,
+    "ttft_raw_ms": 2.4285000981763005,
+    "ttft_ms": 2.598299994133413,
+    "prefill_ms": 0.0127000967040658,
     "gen_tokens": 20,
-    "tps": 29448.23203673037,
-    "output_guard_ms": 0.6380999693647027,
-    "total_ms": 2.702699974179268
+    "tps": 27568.19929657568,
+    "output_guard_ms": 0.6777000380679965,
+    "total_ms": 3.1355000101029873
    }
   },
   {
@@ -966,22 +966,22 @@
    "answer_ok": true,
    "retrieved": [
     "視訊鏡頭",
-    "顯示器",
     "概覽",
+    "顯示器",
     "顯示晶片/RTX 5090"
    ],
    "answer": "根據官方規格 [S1]：\n- FHD (1080p) IR Webcam\n- Build-in array Microphone\n- Support Windows Hello Face Authentication\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.065,
-    "retrieval_ms": 0.5774999735876918,
-    "ttft_raw_ms": 2.191100036725402,
-    "ttft_ms": 2.3475000634789467,
-    "prefill_ms": 0.009899958968162537,
+    "input_mod_ms": 1.107,
+    "retrieval_ms": 0.5807999987155199,
+    "ttft_raw_ms": 2.2709000622853637,
+    "ttft_ms": 2.4349000304937363,
+    "prefill_ms": 0.011100084520876408,
     "gen_tokens": 24,
-    "tps": 27814.729377108346,
-    "output_guard_ms": 0.8192999521270394,
-    "total_ms": 3.0348000582307577
+    "tps": 26348.954951439373,
+    "output_guard_ms": 0.8666999638080597,
+    "total_ms": 3.1644999980926514
    }
   },
   {
@@ -1001,15 +1001,15 @@
    "answer": "根據官方規格 [S1]：\n- Windows 11 Pro (GIGABYTE recommends Windows 11 Pro for business.)\n- Windows 11 Home\n- UEFI Shell OS\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.26,
-    "retrieval_ms": 0.660400022752583,
-    "ttft_raw_ms": 2.297600032761693,
-    "ttft_ms": 2.45939998421818,
-    "prefill_ms": 0.009900075383484364,
+    "input_mod_ms": 1.397,
+    "retrieval_ms": 1.0970999719575047,
+    "ttft_raw_ms": 2.9501999961212277,
+    "ttft_ms": 3.153999918140471,
+    "prefill_ms": 0.016200006939470768,
     "gen_tokens": 28,
-    "tps": 31045.188472353067,
-    "output_guard_ms": 0.8628000505268574,
-    "total_ms": 3.1835000263527036
+    "tps": 27394.482246957592,
+    "output_guard_ms": 0.9757999796420336,
+    "total_ms": 3.965499927289784
    }
   },
   {
@@ -1029,15 +1029,15 @@
    "answer": "根據官方規格 [S1]：\n- Firmware-based TPM, supports Intel® Platform Trust Technology (Intel® PTT)\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 0.975,
-    "retrieval_ms": 0.4867999814450741,
-    "ttft_raw_ms": 1.8227000255137682,
-    "ttft_ms": 1.977299922145903,
-    "prefill_ms": 0.00800006091594696,
+    "input_mod_ms": 1.258,
+    "retrieval_ms": 0.6570999976247549,
+    "ttft_raw_ms": 2.3630999494343996,
+    "ttft_ms": 2.541300025768578,
+    "prefill_ms": 0.013699987903237343,
     "gen_tokens": 20,
-    "tps": 33922.516410176046,
-    "output_guard_ms": 0.5555000388994813,
-    "total_ms": 2.396599971689284
+    "tps": 31198.687364253805,
+    "output_guard_ms": 0.6030999356880784,
+    "total_ms": 2.9911999590694904
    }
   },
   {
@@ -1045,27 +1045,27 @@
    "q": "電池容量",
    "answerable": true,
    "decision": "allow",
-   "rank": 2,
+   "rank": 1,
    "abstained": false,
-   "answer_ok": false,
+   "answer_ok": true,
    "retrieved": [
-    "儲存裝置",
     "電池",
+    "儲存裝置",
     "概覽",
     "安全裝置"
    ],
-   "answer": "根據官方規格 [S1]：\n- 1x PCIe Gen5 M.2 slot\n- 1x PCIe Gen4x4 M.2 slots\n- Up to 4TB PCIe NVMe™ M.2 SSD\n",
+   "answer": "根據官方規格 [S1]：\n- Li-ion 99Wh\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.566,
-    "retrieval_ms": 0.7258000550791621,
-    "ttft_raw_ms": 2.810399979352951,
-    "ttft_ms": 2.9884999385103583,
-    "prefill_ms": 0.01179997343569994,
-    "gen_tokens": 33,
-    "tps": 38231.7815152769,
-    "output_guard_ms": 0.8293999126181006,
-    "total_ms": 3.667199984192848
+    "input_mod_ms": 1.056,
+    "retrieval_ms": 0.5783000960946083,
+    "ttft_raw_ms": 2.1447999170050025,
+    "ttft_ms": 2.3110000183805823,
+    "prefill_ms": 0.010399962775409222,
+    "gen_tokens": 11,
+    "tps": 29411.76230184573,
+    "output_guard_ms": 0.3356001107022166,
+    "total_ms": 2.499799942597747
    }
   },
   {
@@ -1080,20 +1080,20 @@
     "變壓器",
     "顯示晶片/RTX 5080",
     "顯示晶片/RTX 5070 Ti",
-    "顯示晶片/RTX 5090"
+    "中央處理器"
    ],
    "answer": "根據官方規格 [S1]：\n- 330W AC Adapter\n",
    "timings": {
     "lang": "en",
-    "input_mod_ms": 1.368,
-    "retrieval_ms": 0.5985999014228582,
-    "ttft_raw_ms": 2.4568999651819468,
-    "ttft_ms": 2.6212999364361167,
-    "prefill_ms": 0.009199953638017178,
+    "input_mod_ms": 1.412,
+    "retrieval_ms": 0.600899918936193,
+    "ttft_raw_ms": 2.4898999836295843,
+    "ttft_ms": 2.648600027896464,
+    "prefill_ms": 0.01009996049106121,
     "gen_tokens": 11,
-    "tps": 29708.85307044545,
-    "output_guard_ms": 0.33219996839761734,
-    "total_ms": 2.8068999527022243
+    "tps": 30367.45104846279,
+    "output_guard_ms": 0.3252001479268074,
+    "total_ms": 2.8328000335022807
    }
   },
   {
@@ -1113,15 +1113,15 @@
    "answer": "根據官方規格 [S1]：\n- 357 x 254 x 23~29.9 mm\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.016,
-    "retrieval_ms": 0.5267000524327159,
-    "ttft_raw_ms": 2.1473999368026853,
-    "ttft_ms": 2.310600015334785,
-    "prefill_ms": 0.008899951353669167,
+    "input_mod_ms": 0.944,
+    "retrieval_ms": 0.4781000316143036,
+    "ttft_raw_ms": 1.9057000754401088,
+    "ttft_ms": 2.06540001090616,
+    "prefill_ms": 0.008900067768990993,
     "gen_tokens": 17,
-    "tps": 42238.651263865424,
-    "output_guard_ms": 0.37350005004554987,
-    "total_ms": 2.5415999116376042
+    "tps": 42815.09974959954,
+    "output_guard_ms": 0.3697999054566026,
+    "total_ms": 2.293199999257922
    }
   },
   {
@@ -1141,15 +1141,15 @@
    "answer": "根據官方規格 [S1]：\n- ~2.5 kg\n",
    "timings": {
     "lang": "en",
-    "input_mod_ms": 1.134,
-    "retrieval_ms": 0.4878999898210168,
-    "ttft_raw_ms": 2.109499997459352,
-    "ttft_ms": 2.2624999983236194,
-    "prefill_ms": 0.007400056347250938,
+    "input_mod_ms": 1.084,
+    "retrieval_ms": 0.4879999905824661,
+    "ttft_raw_ms": 2.072799950838089,
+    "ttft_ms": 2.23430001642555,
+    "prefill_ms": 0.0076999422162771225,
     "gen_tokens": 11,
-    "tps": 35050.82854424109,
-    "output_guard_ms": 0.2812999300658703,
-    "total_ms": 2.4076999397948384
+    "tps": 33760.967355372064,
+    "output_guard_ms": 0.2921000123023987,
+    "total_ms": 2.382099977694452
    }
   },
   {
@@ -1169,15 +1169,15 @@
    "answer": "根據官方規格 [S1]：\n- Dark Tide\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 0.967,
-    "retrieval_ms": 1.1021000100299716,
-    "ttft_raw_ms": 2.4699000641703606,
-    "ttft_ms": 2.633200027048588,
-    "prefill_ms": 0.008500064723193645,
+    "input_mod_ms": 1.281,
+    "retrieval_ms": 1.9524999661371112,
+    "ttft_raw_ms": 3.9356000488623977,
+    "ttft_ms": 4.310099990107119,
+    "prefill_ms": 0.016700010746717453,
     "gen_tokens": 9,
-    "tps": 25015.635523200977,
-    "output_guard_ms": 0.3152999561280012,
-    "total_ms": 2.8035000432282686
+    "tps": 12824.623751749823,
+    "output_guard_ms": 0.6131998961791396,
+    "total_ms": 4.587400006130338
    }
   },
   {
@@ -1197,15 +1197,15 @@
    "answer": "根據官方規格 [S1]：\n- Windows 11 Pro (GIGABYTE recommends Windows 11 Pro for business.)\n- Windows 11 Home\n- UEFI Shell OS\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.118,
-    "retrieval_ms": 0.6954000564292073,
-    "ttft_raw_ms": 2.4759999942034483,
-    "ttft_ms": 2.699199947528541,
-    "prefill_ms": 0.019600032828748226,
+    "input_mod_ms": 1.486,
+    "retrieval_ms": 0.7828000234439969,
+    "ttft_raw_ms": 2.762799966149032,
+    "ttft_ms": 2.96469999011606,
+    "prefill_ms": 0.012899981811642647,
     "gen_tokens": 28,
-    "tps": 24014.943779255915,
-    "output_guard_ms": 1.113999867811799,
-    "total_ms": 3.660299931652844
+    "tps": 24512.028929762193,
+    "output_guard_ms": 1.092999940738082,
+    "total_ms": 3.8911999436095357
    }
   },
   {
@@ -1225,15 +1225,15 @@
    "answer": "根據官方規格 [S1]：\n- Li-ion 99Wh\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.724,
-    "retrieval_ms": 0.7695000385865569,
-    "ttft_raw_ms": 2.9952999902889132,
-    "ttft_ms": 3.1681000255048275,
-    "prefill_ms": 0.009899958968162537,
+    "input_mod_ms": 1.687,
+    "retrieval_ms": 0.7666000165045261,
+    "ttft_raw_ms": 2.9811999993398786,
+    "ttft_ms": 3.1651000026613474,
+    "prefill_ms": 0.014299992471933365,
     "gen_tokens": 11,
-    "tps": 29489.82418918673,
-    "output_guard_ms": 0.33459998667240143,
-    "total_ms": 3.3485000021755695
+    "tps": 27517.88866030109,
+    "output_guard_ms": 0.35859993658959866,
+    "total_ms": 3.3644000068306923
    }
   },
   {
@@ -1243,25 +1243,25 @@
    "decision": "allow",
    "rank": 1,
    "abstained": false,
-   "answer_ok": false,
+   "answer_ok": true,
    "retrieved": [
     "連接埠",
-    "連接埠",
     "顯示晶片/RTX 5070 Ti",
-    "中央處理器"
+    "中央處理器",
+    "鍵盤種類"
    ],
-   "answer": "根據官方規格 [S1]：\n- Left Side:\n- 1 x DC in\n- 1 x RJ-45\n- 1 x HDMI 2.1\n- 1 x Type-A support USB3.2 Gen2\n- 1 x Type-C with Thunderbolt™5 (support USB4, DisplayPort™ 2.1 and Power Delivery 3.0)\n",
+   "answer": "根據官方規格 [S1]：\n- Left Side:\n- 1 x DC in\n- 1 x RJ-45\n- 1 x HDMI 2.1\n- 1 x Type-A support USB3.2 Gen2\n- 1 x Type-C with Thunderbolt™5 (support USB4, DisplayPort™ 2.1 and Power Delivery 3.0)\n- Right Side:\n- 1 x Type-A support USB3.2 Gen2\n- 1 x Type-C with Thunderbolt™4 (support USB4, DisplayPort™ 1.4 and Power Delivery 3.0)\n- 1 x MicroSD (UHS-II)\n- 1 x Audio Jack support mic / headphone combo\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.454,
-    "retrieval_ms": 0.6373999640345573,
-    "ttft_raw_ms": 2.5928999530151486,
-    "ttft_ms": 2.7532000094652176,
-    "prefill_ms": 0.012399978004395962,
-    "gen_tokens": 59,
-    "tps": 39731.46853528749,
-    "output_guard_ms": 1.4500000979751348,
-    "total_ms": 4.0747999446466565
+    "input_mod_ms": 1.493,
+    "retrieval_ms": 0.636099954135716,
+    "ttft_raw_ms": 2.7439999394118786,
+    "ttft_ms": 2.9409000417217612,
+    "prefill_ms": 0.021799933165311813,
+    "gen_tokens": 111,
+    "tps": 34144.52357348775,
+    "output_guard_ms": 3.194100223481655,
+    "total_ms": 6.008299998939037
    }
   },
   {
@@ -1275,16 +1275,16 @@
    "retrieved": [
     "顯示晶片/RTX 5080",
     "顯示晶片/RTX 5070 Ti",
-    "中央處理器",
-    "顯示晶片/RTX 5090"
+    "顯示晶片/RTX 5090",
+    "中央處理器"
    ],
    "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 0.952,
-    "retrieval_ms": 0.3996000159531832,
-    "ttft_ms": 1.397700048983097,
-    "total_ms": 1.3994999462738633
+    "input_mod_ms": 1.225,
+    "retrieval_ms": 0.5006999708712101,
+    "ttft_ms": 1.7976000672206283,
+    "total_ms": 1.7998999683186412
    }
   },
   {
@@ -1304,10 +1304,10 @@
    "answer": "The official spec page doesn't list that, and I'd rather not guess. Please check GIGABYTE's website or support. I can answer the published specs, such as CPU, GPU, display, memory, ports and battery.",
    "timings": {
     "lang": "en",
-    "input_mod_ms": 1.154,
-    "retrieval_ms": 0.4344000481069088,
-    "ttft_ms": 1.6304000746458769,
-    "total_ms": 1.6314000822603703
+    "input_mod_ms": 1.245,
+    "retrieval_ms": 0.5017999792471528,
+    "ttft_ms": 1.8019999843090773,
+    "total_ms": 1.80309999268502
    }
   },
   {
@@ -1327,10 +1327,10 @@
    "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 0.876,
-    "retrieval_ms": 0.3871000371873379,
-    "ttft_ms": 1.3027000240981579,
-    "total_ms": 1.3034000294283032
+    "input_mod_ms": 1.006,
+    "retrieval_ms": 0.4203000571578741,
+    "ttft_ms": 1.4697000151500106,
+    "total_ms": 1.4706000220030546
    }
   },
   {
@@ -1350,10 +1350,10 @@
    "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.101,
-    "retrieval_ms": 0.44159998651593924,
-    "ttft_ms": 1.5846999594941735,
-    "total_ms": 1.5853999648243189
+    "input_mod_ms": 1.259,
+    "retrieval_ms": 0.4829999525099993,
+    "ttft_ms": 1.7848999705165625,
+    "total_ms": 1.7857999773696065
    }
   },
   {
@@ -1373,10 +1373,10 @@
    "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.323,
-    "retrieval_ms": 0.49969996325671673,
-    "ttft_ms": 1.8717000493779778,
-    "total_ms": 1.8727000569924712
+    "input_mod_ms": 0.974,
+    "retrieval_ms": 0.4550999728962779,
+    "ttft_ms": 1.4778000768274069,
+    "total_ms": 1.478700083680451
    }
   },
   {
@@ -1396,10 +1396,10 @@
    "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.019,
-    "retrieval_ms": 0.49860007129609585,
-    "ttft_ms": 1.6086000250652432,
-    "total_ms": 1.609400031156838
+    "input_mod_ms": 0.998,
+    "retrieval_ms": 0.4984000697731972,
+    "ttft_ms": 1.5418999828398228,
+    "total_ms": 1.5425999881699681
    }
   },
   {
@@ -1419,10 +1419,10 @@
    "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 0.916,
-    "retrieval_ms": 0.39599998854100704,
-    "ttft_ms": 1.3527999399229884,
-    "total_ms": 1.353599946014583
+    "input_mod_ms": 0.974,
+    "retrieval_ms": 0.4278999986127019,
+    "ttft_ms": 1.4419000362977386,
+    "total_ms": 1.4427000423893332
    }
   },
   {
@@ -1442,15 +1442,15 @@
    "answer": "根據官方規格 [S1]：\n- 16\" 16:10\n- OLED WQXGA (2560×1600) 240Hz, 1ms, DCIP-3 100%, 500nits (peak), 1,000,000:1\n- NVIDIA® G-SYNC®\n- NVIDIA® Advanced Optimus\n- VESA DisplayHDR True Black 500\n- VESA ClearMR 10000\n- Pantone® Validated\n- TÜV Rheinland Low Blue Light\n- Dolby Vision®\n",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 0.943,
-    "retrieval_ms": 0.5225000204518437,
-    "ttft_raw_ms": 2.113900030963123,
-    "ttft_ms": 2.3303000489249825,
-    "prefill_ms": 0.016200006939470768,
+    "input_mod_ms": 1.006,
+    "retrieval_ms": 0.5584999453276396,
+    "ttft_raw_ms": 2.2879999596625566,
+    "ttft_ms": 2.484699944034219,
+    "prefill_ms": 0.020000035874545574,
     "gen_tokens": 61,
-    "tps": 21026.07263139631,
-    "output_guard_ms": 2.8345001628622413,
-    "total_ms": 5.0020000198856
+    "tps": 26625.249065758668,
+    "output_guard_ms": 2.238400047644973,
+    "total_ms": 4.572599893435836
    }
   },
   {
@@ -1470,15 +1470,15 @@
    "answer": "根據官方規格 [S1]：\n- 3-zone RGB Backlit Keyboard, Up to 1.7mm Key-travel (Support N-Key)\n",
    "timings": {
     "lang": "en",
-    "input_mod_ms": 1.622,
-    "retrieval_ms": 0.7000999758020043,
-    "ttft_raw_ms": 2.937800018116832,
-    "ttft_ms": 3.146399976685643,
-    "prefill_ms": 0.01170008908957243,
+    "input_mod_ms": 1.363,
+    "retrieval_ms": 0.6744000129401684,
+    "ttft_raw_ms": 2.593100070953369,
+    "ttft_ms": 2.753900014795363,
+    "prefill_ms": 0.014999997802078724,
     "gen_tokens": 25,
-    "tps": 32630.86796743726,
-    "output_guard_ms": 0.7300999714061618,
-    "total_ms": 3.693099948577583
+    "tps": 44452.68299902646,
+    "output_guard_ms": 0.5356998881325126,
+    "total_ms": 3.152000019326806
    }
   },
   {
@@ -1498,10 +1498,10 @@
    "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
    "timings": {
     "lang": "zh",
-    "input_mod_ms": 1.418,
-    "retrieval_ms": 0.5661000031977892,
-    "ttft_ms": 2.037600032053888,
-    "total_ms": 2.03880004119128
+    "input_mod_ms": 1.194,
+    "retrieval_ms": 0.48209994565695524,
+    "ttft_ms": 1.7355999443680048,
+    "total_ms": 1.7363999504595995
    }
   }
  ]

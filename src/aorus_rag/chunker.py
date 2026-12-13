@@ -23,7 +23,7 @@ from pathlib import Path
 
 from .glossary import KEY_EN_NAME, SPEC_KEY_ALIASES
 
-MAX_VALUES_PER_CHUNK = 8
+MAX_VALUES_PER_CHUNK = 20
 
 
 @dataclass

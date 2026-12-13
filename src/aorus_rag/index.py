@@ -129,7 +129,8 @@ class HybridRetriever:
         rb, rd = ranks(bm), ranks(dn)
         w_b, w_d = {"hybrid": (1, 1), "bm25": (1, 0), "dense": (0, 1)}[self.mode]
         fused = np.where(mask, w_b / (self.rrf_k + rb + 1) + w_d / (self.rrf_k + rd + 1), -np.inf)
-        order = [i for i in np.argsort(-fused, kind="stable") if mask[i]]
+        # 平手時用向量相似度決定，不再依原始資料順序
+        order = [i for i in np.lexsort((-dn, -fused)) if mask[i]]
 
         hits: list[Hit] = []
         for i in order:
