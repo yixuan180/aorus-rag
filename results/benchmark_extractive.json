@@ -1,0 +1,132 @@
+{
+ "env": {
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+  "gpu": null,
+  "backend": "extractive",
+  "backend_cfg": {},
+  "model_file_mib": null,
+  "embedder": "hashed-ngram-2048",
+  "n_queries": 10,
+  "repeats": 3
+ },
+ "load_s": 0.0,
+ "memory": {
+  "vram_before_mib": null,
+  "vram_after_load_mib": null,
+  "vram_peak_mib": null,
+  "rss_before_mib": 36.9,
+  "rss_peak_mib": 39.7,
+  "budget_mib": 4096,
+  "fits_4gb": null
+ },
+ "moderation_on": {
+  "ttft_raw_ms": {
+   "mean": 1.94,
+   "p50": 1.58,
+   "p95": 2.51,
+   "n": 30
+  },
+  "ttft_ms": {
+   "mean": 2.01,
+   "p50": 1.66,
+   "p95": 2.57,
+   "n": 30
+  },
+  "tps": {
+   "mean": 96574.09,
+   "p50": 96060.51,
+   "p95": 131158.6,
+   "n": 30
+  },
+  "gen_tokens": {
+   "mean": 33.4,
+   "p50": 31.0,
+   "p95": 61,
+   "n": 30
+  },
+  "input_mod_ms": {
+   "mean": 0.96,
+   "p50": 0.78,
+   "p95": 1.02,
+   "n": 30
+  },
+  "retrieval_ms": {
+   "mean": 0.64,
+   "p50": 0.49,
+   "p95": 1.21,
+   "n": 30
+  },
+  "output_guard_ms": {
+   "mean": 0.34,
+   "p50": 0.27,
+   "p95": 0.8,
+   "n": 30
+  },
+  "total_ms": {
+   "mean": 2.3,
+   "p50": 2.0,
+   "p95": 3.04,
+   "n": 30
+  },
+  "not_allowed": 0
+ },
+ "moderation_off": {
+  "ttft_raw_ms": {
+   "mean": 0.32,
+   "p50": 0.32,
+   "p95": 0.37,
+   "n": 30
+  },
+  "ttft_ms": {
+   "mean": 0.32,
+   "p50": 0.32,
+   "p95": 0.37,
+   "n": 30
+  },
+  "tps": {
+   "mean": 14486506.96,
+   "p50": 14318456.04,
+   "p95": 21183346.12,
+   "n": 30
+  },
+  "gen_tokens": {
+   "mean": 33.4,
+   "p50": 31.0,
+   "p95": 61,
+   "n": 30
+  },
+  "input_mod_ms": {
+   "mean": 0.0,
+   "p50": 0.0,
+   "p95": 0.0,
+   "n": 30
+  },
+  "retrieval_ms": {
+   "mean": 0.29,
+   "p50": 0.29,
+   "p95": 0.33,
+   "n": 30
+  },
+  "output_guard_ms": {
+   "mean": 0.0,
+   "p50": 0.0,
+   "p95": 0.0,
+   "n": 30
+  },
+  "total_ms": {
+   "mean": 0.33,
+   "p50": 0.33,
+   "p95": 0.38,
+   "n": 30
+  },
+  "not_allowed": 0
+ },
+ "moderation_overhead_ms": {
+  "ttft_shown": 1.69,
+  "ttft_raw": 1.62,
+  "total": 1.97,
+  "input_mod_mean": 0.96,
+  "output_guard_mean": 0.34
+ }
+}

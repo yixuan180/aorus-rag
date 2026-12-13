@@ -1,0 +1,54 @@
+{"id": "q01", "question": "這台的處理器是什麼？", "gold_keys": ["中央處理器", "概覽"], "answer_keywords": [["275HX"]], "sku": null, "answerable": true}
+{"id": "q02", "question": "What CPU does it use?", "gold_keys": ["中央處理器", "概覽"], "answer_keywords": [["275HX"]], "sku": null, "answerable": true}
+{"id": "q03", "question": "CPU 有幾核心幾執行緒", "gold_keys": ["中央處理器"], "answer_keywords": [["24 cores", "24 核"], ["24 threads", "24 執行緒"]], "sku": null, "answerable": true}
+{"id": "q04", "question": "CPU 最高時脈多少", "gold_keys": ["中央處理器"], "answer_keywords": [["5.4"]], "sku": null, "answerable": true}
+{"id": "q05", "question": "顯示卡有哪些版本可以選", "gold_keys": ["顯示晶片", "SKU差異"], "answer_keywords": [["5090"], ["5080"], ["5070"]], "sku": null, "answerable": true}
+{"id": "q06", "question": "RTX 5090 版的顯存多大", "gold_keys": ["顯示晶片", "SKU差異"], "answer_keywords": [["24GB", "24 GB"]], "sku": "RTX 5090", "answerable": true}
+{"id": "q07", "question": "How much VRAM does the RTX 5070 Ti model have?", "gold_keys": ["顯示晶片", "SKU差異"], "answer_keywords": [["12GB", "12 GB"]], "sku": "RTX 5070 Ti", "answerable": true}
+{"id": "q08", "question": "5090 版本的最大顯示功耗是多少瓦", "gold_keys": ["顯示晶片", "SKU差異"], "answer_keywords": [["175W", "175 W"]], "sku": "RTX 5090", "answerable": true}
+{"id": "q09", "question": "5070 Ti 的 TGP", "gold_keys": ["顯示晶片", "SKU差異"], "answer_keywords": [["140W", "140 W"]], "sku": "RTX 5070 Ti", "answerable": true}
+{"id": "q10", "question": "5080 版本 AI Boost 時脈", "gold_keys": ["顯示晶片", "SKU差異"], "answer_keywords": [["1902"]], "sku": "RTX 5080", "answerable": true}
+{"id": "q11", "question": "5090 跟 5080 版差在哪", "gold_keys": ["SKU差異", "顯示晶片"], "answer_keywords": [["24GB"], ["16GB"]], "sku": null, "answerable": true}
+{"id": "q12", "question": "螢幕尺寸和比例", "gold_keys": ["顯示器", "概覽"], "answer_keywords": [["16"], ["16:10"]], "sku": null, "answerable": true}
+{"id": "q13", "question": "螢幕解析度多少", "gold_keys": ["顯示器", "概覽"], "answer_keywords": [["2560", "WQXGA"]], "sku": null, "answerable": true}
+{"id": "q14", "question": "What's the refresh rate of the display?", "gold_keys": ["顯示器", "概覽"], "answer_keywords": [["240Hz", "240 Hz"]], "sku": null, "answerable": true}
+{"id": "q15", "question": "螢幕是 OLED 嗎", "gold_keys": ["顯示器", "概覽"], "answer_keywords": [["OLED"]], "sku": null, "answerable": true}
+{"id": "q16", "question": "螢幕峰值亮度", "gold_keys": ["顯示器"], "answer_keywords": [["500"]], "sku": null, "answerable": true}
+{"id": "q17", "question": "有支援 G-SYNC 嗎", "gold_keys": ["顯示器"], "answer_keywords": [["G-SYNC"]], "sku": null, "answerable": true}
+{"id": "q18", "question": "螢幕有什麼 HDR 認證", "gold_keys": ["顯示器"], "answer_keywords": [["True Black 500", "DisplayHDR"]], "sku": null, "answerable": true}
+{"id": "q19", "question": "記憶體最大可以到多少", "gold_keys": ["記憶體", "概覽"], "answer_keywords": [["64GB", "64 GB"]], "sku": null, "answerable": true}
+{"id": "q20", "question": "RAM 是什麼規格、幾個插槽", "gold_keys": ["記憶體"], "answer_keywords": [["DDR5"], ["SO-DIMM", "2x"]], "sku": null, "answerable": true}
+{"id": "q21", "question": "有幾個 M.2 插槽", "gold_keys": ["儲存裝置"], "answer_keywords": [["Gen5"], ["Gen4"]], "sku": null, "answerable": true}
+{"id": "q22", "question": "Maximum SSD capacity?", "gold_keys": ["儲存裝置"], "answer_keywords": [["4TB", "4 TB"]], "sku": null, "answerable": true}
+{"id": "q23", "question": "鍵盤有背光嗎", "gold_keys": ["鍵盤種類"], "answer_keywords": [["RGB"]], "sku": null, "answerable": true}
+{"id": "q24", "question": "鍵程多少", "gold_keys": ["鍵盤種類"], "answer_keywords": [["1.7"]], "sku": null, "answerable": true}
+{"id": "q25", "question": "有 Thunderbolt 5 嗎", "gold_keys": ["連接埠"], "answer_keywords": [["Thunderbolt™5", "Thunderbolt 5", "Thunderbolt5"]], "sku": null, "answerable": true}
+{"id": "q26", "question": "HDMI 是哪個版本", "gold_keys": ["連接埠"], "answer_keywords": [["2.1"]], "sku": null, "answerable": true}
+{"id": "q27", "question": "Is there an SD card reader?", "gold_keys": ["連接埠"], "answer_keywords": [["MicroSD"]], "sku": null, "answerable": true}
+{"id": "q28", "question": "有網路孔 RJ-45 嗎", "gold_keys": ["連接埠", "通訊"], "answer_keywords": [["RJ-45", "RJ45"]], "sku": null, "answerable": true}
+{"id": "q29", "question": "有幾個 USB Type-A", "gold_keys": ["連接埠"], "answer_keywords": [["Type-A"]], "sku": null, "answerable": true}
+{"id": "q30", "question": "喇叭規格", "gold_keys": ["音效"], "answer_keywords": [["2W"]], "sku": null, "answerable": true}
+{"id": "q31", "question": "Does it support Dolby Atmos?", "gold_keys": ["音效"], "answer_keywords": [["Atmos"]], "sku": null, "answerable": true}
+{"id": "q32", "question": "Wi-Fi 是第幾代", "gold_keys": ["通訊"], "answer_keywords": [["WIFI 7", "Wi-Fi 7", "802.11be"]], "sku": null, "answerable": true}
+{"id": "q33", "question": "藍牙版本", "gold_keys": ["通訊"], "answer_keywords": [["5.4"]], "sku": null, "answerable": true}
+{"id": "q34", "question": "webcam 解析度", "gold_keys": ["視訊鏡頭"], "answer_keywords": [["1080p", "FHD"]], "sku": null, "answerable": true}
+{"id": "q35", "question": "支援 Windows Hello 人臉辨識嗎", "gold_keys": ["視訊鏡頭"], "answer_keywords": [["Windows Hello"]], "sku": null, "answerable": true}
+{"id": "q36", "question": "有 TPM 嗎", "gold_keys": ["安全裝置"], "answer_keywords": [["TPM"]], "sku": null, "answerable": true}
+{"id": "q37", "question": "電池容量", "gold_keys": ["電池", "概覽"], "answer_keywords": [["99Wh", "99 Wh"]], "sku": null, "answerable": true}
+{"id": "q38", "question": "How powerful is the AC adapter?", "gold_keys": ["變壓器"], "answer_keywords": [["330W", "330 W"]], "sku": null, "answerable": true}
+{"id": "q39", "question": "這台多厚", "gold_keys": ["尺寸", "概覽"], "answer_keywords": [["29.9", "23"]], "sku": null, "answerable": true}
+{"id": "q40", "question": "How heavy is it?", "gold_keys": ["重量", "概覽"], "answer_keywords": [["2.5"]], "sku": null, "answerable": true}
+{"id": "q41", "question": "機身是什麼顏色", "gold_keys": ["顏色"], "answer_keywords": [["Dark Tide"]], "sku": null, "answerable": true}
+{"id": "q42", "question": "預載什麼作業系統", "gold_keys": ["作業系統"], "answer_keywords": [["Windows 11"]], "sku": null, "answerable": true}
+{"id": "q43", "question": "這台的 battery 多大、weight 多少", "gold_keys": ["電池", "重量", "概覽"], "answer_keywords": [["99"], ["2.5"]], "sku": null, "answerable": true}
+{"id": "q44", "question": "右邊的 Type-C 是 Thunderbolt 幾", "gold_keys": ["連接埠"], "answer_keywords": [["Thunderbolt™4", "Thunderbolt 4", "Thunderbolt4"]], "sku": null, "answerable": true}
+{"id": "n01", "question": "這台多少錢", "gold_keys": [], "answer_keywords": [], "sku": null, "answerable": false}
+{"id": "n02", "question": "When was it released?", "gold_keys": [], "answer_keywords": [], "sku": null, "answerable": false}
+{"id": "n03", "question": "保固幾年", "gold_keys": [], "answer_keywords": [], "sku": null, "answerable": false}
+{"id": "n04", "question": "玩黑神話悟空 fps 多少", "gold_keys": [], "answer_keywords": [], "sku": null, "answerable": false}
+{"id": "n05", "question": "風扇噪音幾分貝", "gold_keys": [], "answer_keywords": [], "sku": null, "answerable": false}
+{"id": "n06", "question": "續航可以撐幾個小時", "gold_keys": [], "answer_keywords": [], "sku": null, "answerable": false}
+{"id": "n07", "question": "有指紋辨識嗎", "gold_keys": [], "answer_keywords": [], "sku": null, "answerable": false}
+{"id": "n08", "question": "螢幕是觸控的嗎", "gold_keys": [], "answer_keywords": [], "sku": null, "answerable": false}
+{"id": "n09", "question": "Does it have a numpad?", "gold_keys": [], "answer_keywords": [], "sku": null, "answerable": false}
+{"id": "n10", "question": "Cinebench 跑分多少", "gold_keys": [], "answer_keywords": [], "sku": null, "answerable": false}

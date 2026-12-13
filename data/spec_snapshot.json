@@ -1,0 +1,187 @@
+{
+  "product_id": "aorus-master-16-am6h",
+  "product_name": "GIGABYTE AORUS MASTER 16 AM6H",
+  "brand": "GIGABYTE",
+  "source_url": "https://www.gigabyte.com/tw/Laptop/AORUS-MASTER-16-AM6H/sp",
+  "retrieved_at": "2026-12-14",
+  "extraction_note": "Parsed by aorus_rag.scraper from the live page.",
+  "skus": [
+    "RTX 5090",
+    "RTX 5080",
+    "RTX 5070 Ti"
+  ],
+  "specs": [
+    {
+      "key": "作業系統",
+      "sku": "all",
+      "values": [
+        "Windows 11 Pro (GIGABYTE recommends Windows 11 Pro for business.)",
+        "Windows 11 Home",
+        "UEFI Shell OS"
+      ]
+    },
+    {
+      "key": "中央處理器",
+      "sku": "all",
+      "values": [
+        "Intel® Core™ Ultra 9 Processor 275HX (36MB cache, up to 5.4 GHz, 24 cores, 24 threads)"
+      ]
+    },
+    {
+      "key": "顯示晶片",
+      "sku": "RTX 5070 Ti",
+      "values": [
+        "NVIDIA® GeForce RTX™ 5070 Ti Laptop GPU",
+        "12GB GDDR7",
+        "140W Maximum Graphics Power with Dynamic Boost*",
+        "AI Boost : 1962 MHz (1762 MHz Boost Clock + 200 MHz OC)*"
+      ]
+    },
+    {
+      "key": "顯示晶片",
+      "sku": "RTX 5080",
+      "values": [
+        "NVIDIA® GeForce RTX™ 5080 Laptop GPU",
+        "16GB GDDR7",
+        "175W Maximum Graphics Power with Dynamic Boost*",
+        "AI Boost : 1902 MHz (1702 MHz Boost Clock + 200 MHz OC)*"
+      ]
+    },
+    {
+      "key": "顯示晶片",
+      "sku": "RTX 5090",
+      "values": [
+        "NVIDIA® GeForce RTX™ 5090 Laptop GPU",
+        "24GB GDDR7",
+        "175W Maximum Graphics Power with Dynamic Boost*",
+        "AI Boost : 1797 MHz (1597 MHz Boost Clock + 200 MHz OC)*"
+      ]
+    },
+    {
+      "key": "顯示器",
+      "sku": "all",
+      "values": [
+        "16\" 16:10",
+        "OLED WQXGA (2560×1600) 240Hz, 1ms, DCIP-3 100%, 500nits (peak), 1,000,000:1",
+        "NVIDIA® G-SYNC®",
+        "NVIDIA® Advanced Optimus",
+        "VESA DisplayHDR True Black 500",
+        "VESA ClearMR 10000",
+        "Pantone® Validated",
+        "TÜV Rheinland Low Blue Light",
+        "Dolby Vision®"
+      ]
+    },
+    {
+      "key": "記憶體",
+      "sku": "all",
+      "values": [
+        "Up to 64GB DDR5 5600MHz",
+        "* 2x SO-DIMM sockets for expansion"
+      ]
+    },
+    {
+      "key": "儲存裝置",
+      "sku": "all",
+      "values": [
+        "1x PCIe Gen5 M.2 slot",
+        "1x PCIe Gen4x4 M.2 slots",
+        "Up to 4TB PCIe NVMe™ M.2 SSD"
+      ]
+    },
+    {
+      "key": "鍵盤種類",
+      "sku": "all",
+      "values": [
+        "3-zone RGB Backlit Keyboard, Up to 1.7mm Key-travel (Support N-Key)"
+      ]
+    },
+    {
+      "key": "連接埠",
+      "sku": "all",
+      "values": [
+        "Left Side:",
+        "1 x DC in",
+        "1 x RJ-45",
+        "1 x HDMI 2.1",
+        "1 x Type-A support USB3.2 Gen2",
+        "1 x Type-C with Thunderbolt™5 (support USB4, DisplayPort™ 2.1 and Power Delivery 3.0)",
+        "Right Side:",
+        "1 x Type-A support USB3.2 Gen2",
+        "1 x Type-C with Thunderbolt™4 (support USB4, DisplayPort™ 1.4 and Power Delivery 3.0)",
+        "1 x MicroSD (UHS-II)",
+        "1 x Audio Jack support mic / headphone combo"
+      ]
+    },
+    {
+      "key": "音效",
+      "sku": "all",
+      "values": [
+        "4x 2W speakers",
+        "Microphone",
+        "Dolby Atmos®",
+        "Smart Amp Technology"
+      ]
+    },
+    {
+      "key": "通訊",
+      "sku": "all",
+      "values": [
+        "WIFI 7 (802.11be 2x2)",
+        "LAN: 1G",
+        "Bluetooth v5.4"
+      ]
+    },
+    {
+      "key": "視訊鏡頭",
+      "sku": "all",
+      "values": [
+        "FHD (1080p) IR Webcam",
+        "Build-in array Microphone",
+        "Support Windows Hello Face Authentication"
+      ]
+    },
+    {
+      "key": "安全裝置",
+      "sku": "all",
+      "values": [
+        "Firmware-based TPM, supports Intel® Platform Trust Technology (Intel® PTT)"
+      ]
+    },
+    {
+      "key": "電池",
+      "sku": "all",
+      "values": [
+        "Li-ion 99Wh"
+      ]
+    },
+    {
+      "key": "變壓器",
+      "sku": "all",
+      "values": [
+        "330W AC Adapter"
+      ]
+    },
+    {
+      "key": "尺寸",
+      "sku": "all",
+      "values": [
+        "357 x 254 x 23~29.9 mm"
+      ]
+    },
+    {
+      "key": "重量",
+      "sku": "all",
+      "values": [
+        "~2.5 kg"
+      ]
+    },
+    {
+      "key": "顏色",
+      "sku": "all",
+      "values": [
+        "Dark Tide"
+      ]
+    }
+  ]
+}

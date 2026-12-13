@@ -1,0 +1,469 @@
+{
+  "version": "2026-12-12",
+  "maintainer_note": "Edit this file to add brands, series or nicknames. Matching is done on normalised text (NFKC, lower-case, Simplified->Traditional, spacing removed). 'ambiguous_aliases' only count when laptop context is present. Add a test case in tests/cases/ for every new alias.",
+  "in_scope_product": {
+    "id": "aorus-master-16-am6h",
+    "brand": "GIGABYTE",
+    "aliases": [
+      "aorus master 16",
+      "aorus master16",
+      "master 16",
+      "am6h",
+      "aorus 16 master",
+      "技嘉 master 16",
+      "這台",
+      "本機",
+      "這款",
+      "這部",
+      "此機",
+      "this laptop",
+      "this notebook",
+      "this model",
+      "this machine",
+      "this one"
+    ]
+  },
+  "same_brand_out_of_scope": {
+    "brand": "GIGABYTE",
+    "note": "Other GIGABYTE / AORUS models: not competitors, but outside this assistant's knowledge base -> guide back.",
+    "models": [
+      "aorus master 18",
+      "aorus 16x",
+      "aorus 17x",
+      "aorus 15",
+      "aorus 17",
+      "aorus elite",
+      "aero 16",
+      "aero 14",
+      "aero x16",
+      "gigabyte g5",
+      "gigabyte g6",
+      "gigabyte g6x",
+      "g6x",
+      "gaming a16",
+      "am6g",
+      "am6e",
+      "bm6h"
+    ]
+  },
+  "competitors": [
+    {
+      "brand": "ASUS",
+      "aliases": [
+        "asus",
+        "華碩",
+        "玩家共和國",
+        "republic of gamers"
+      ],
+      "masked": [
+        "華[x×*＊○?]"
+      ],
+      "ambiguous_aliases": [
+        "rog",
+        "tuf"
+      ],
+      "laptop_lines": [
+        "rog strix",
+        "strix scar",
+        "strix g16",
+        "strix g18",
+        "scar 16",
+        "scar 18",
+        "zephyrus",
+        "幻16",
+        "幻14",
+        "幻x",
+        "槍神",
+        "魔霸",
+        "tuf gaming",
+        "天選",
+        "飛行堡壘",
+        "zenbook",
+        "vivobook",
+        "proart p16",
+        "studiobook",
+        "rog flow"
+      ],
+      "makes_peripherals": true
+    },
+    {
+      "brand": "MSI",
+      "aliases": [
+        "msi",
+        "微星",
+        "micro-star"
+      ],
+      "masked": [
+        "微[x×*＊○?]"
+      ],
+      "ambiguous_aliases": [],
+      "laptop_lines": [
+        "titan 18",
+        "titan gt",
+        "msi titan",
+        "raider",
+        "stealth 16",
+        "stealth 18",
+        "msi stealth",
+        "vector 16",
+        "crosshair",
+        "katana",
+        "sword 16",
+        "cyborg 15",
+        "pulse 17",
+        "prestige 16",
+        "泰坦",
+        "強襲",
+        "隱刃",
+        "冒險家"
+      ],
+      "makes_peripherals": true
+    },
+    {
+      "brand": "Razer",
+      "aliases": [
+        "razer",
+        "雷蛇"
+      ],
+      "masked": [],
+      "ambiguous_aliases": [
+        "blade"
+      ],
+      "laptop_lines": [
+        "razer blade",
+        "blade 14",
+        "blade 16",
+        "blade 18",
+        "靈刃"
+      ],
+      "makes_peripherals": true
+    },
+    {
+      "brand": "Lenovo",
+      "aliases": [
+        "lenovo",
+        "聯想"
+      ],
+      "masked": [
+        "聯[x×*＊○?]"
+      ],
+      "ambiguous_aliases": [
+        "legion"
+      ],
+      "laptop_lines": [
+        "legion pro",
+        "legion 7",
+        "legion 9",
+        "legion 5",
+        "拯救者",
+        "thinkpad",
+        "ideapad",
+        "yoga slim",
+        "yoga pro",
+        "lenovo loq",
+        "loq 15"
+      ],
+      "makes_peripherals": true
+    },
+    {
+      "brand": "Dell",
+      "aliases": [
+        "dell",
+        "戴爾"
+      ],
+      "masked": [],
+      "ambiguous_aliases": [],
+      "laptop_lines": [
+        "alienware",
+        "外星人",
+        "xps 16",
+        "xps 14",
+        "xps 13",
+        "dell g16",
+        "dell g15",
+        "inspiron",
+        "precision 5690",
+        "dell pro max"
+      ],
+      "makes_peripherals": true
+    },
+    {
+      "brand": "HP",
+      "aliases": [
+        "惠普",
+        "hewlett-packard",
+        "hewlett packard"
+      ],
+      "masked": [],
+      "ambiguous_aliases": [
+        "hp"
+      ],
+      "laptop_lines": [
+        "omen transcend",
+        "omen max",
+        "omen 16",
+        "hp omen",
+        "暗影精靈",
+        "victus",
+        "光影精靈",
+        "spectre x360",
+        "hp envy",
+        "zbook",
+        "omnibook"
+      ],
+      "makes_peripherals": true
+    },
+    {
+      "brand": "Acer",
+      "aliases": [
+        "acer",
+        "宏碁",
+        "宏基"
+      ],
+      "masked": [
+        "宏[x×*＊○?]"
+      ],
+      "ambiguous_aliases": [],
+      "laptop_lines": [
+        "predator",
+        "掠奪者",
+        "helios",
+        "acer nitro",
+        "nitro v",
+        "暗影騎士",
+        "swift go",
+        "swift x",
+        "aspire"
+      ],
+      "makes_peripherals": true
+    },
+    {
+      "brand": "Apple",
+      "aliases": [
+        "apple",
+        "蘋果",
+        "果粉",
+        "水果牌"
+      ],
+      "masked": [],
+      "ambiguous_aliases": [],
+      "laptop_lines": [
+        "macbook",
+        "macbook pro",
+        "macbook air",
+        "mbp",
+        "m4 max",
+        "m4 pro",
+        "m3 max",
+        "m5 max",
+        "m5 pro",
+        "apple silicon"
+      ],
+      "makes_peripherals": true
+    },
+    {
+      "brand": "Samsung",
+      "aliases": [
+        "samsung",
+        "三星"
+      ],
+      "masked": [],
+      "ambiguous_aliases": [],
+      "laptop_lines": [
+        "galaxy book"
+      ],
+      "makes_peripherals": true
+    },
+    {
+      "brand": "Microsoft Surface",
+      "aliases": [],
+      "masked": [],
+      "ambiguous_aliases": [],
+      "laptop_lines": [
+        "surface laptop",
+        "surface pro",
+        "surface book"
+      ],
+      "makes_peripherals": true,
+      "note": "'microsoft' / 'windows' alone are component vendors (OS), not a competitor signal."
+    },
+    {
+      "brand": "Huawei",
+      "aliases": [
+        "huawei",
+        "華為"
+      ],
+      "masked": [],
+      "ambiguous_aliases": [],
+      "laptop_lines": [
+        "matebook"
+      ],
+      "makes_peripherals": true
+    },
+    {
+      "brand": "Xiaomi",
+      "aliases": [
+        "xiaomi",
+        "小米"
+      ],
+      "masked": [],
+      "ambiguous_aliases": [],
+      "laptop_lines": [
+        "redmi book",
+        "小米筆記本",
+        "xiaomi book"
+      ],
+      "makes_peripherals": true
+    },
+    {
+      "brand": "LG",
+      "aliases": [],
+      "masked": [],
+      "ambiguous_aliases": [
+        "lg"
+      ],
+      "laptop_lines": [
+        "lg gram",
+        "gram pro"
+      ],
+      "makes_peripherals": true
+    },
+    {
+      "brand": "Others",
+      "aliases": [
+        "機械師",
+        "機械革命",
+        "machenike",
+        "mechrevo",
+        "thunderobot",
+        "雷神911",
+        "clevo",
+        "藍天模具",
+        "xmg",
+        "eluktronics",
+        "framework laptop",
+        "炫龍",
+        "神舟"
+      ],
+      "masked": [],
+      "ambiguous_aliases": [],
+      "laptop_lines": [
+        "framework 16",
+        "xmg neo",
+        "雷神zero"
+      ],
+      "makes_peripherals": false
+    }
+  ],
+  "component_vendors": [
+    "intel",
+    "nvidia",
+    "geforce",
+    "amd",
+    "radeon",
+    "microsoft",
+    "windows",
+    "dolby",
+    "pantone",
+    "tüv",
+    "tuv",
+    "vesa",
+    "kingston",
+    "crucial",
+    "western digital",
+    "wd black",
+    "seagate",
+    "sk hynix",
+    "hynix",
+    "micron",
+    "realtek",
+    "qualcomm",
+    "mediatek",
+    "killer",
+    "thunderbolt",
+    "usb-if",
+    "bluetooth sig",
+    "wi-fi alliance",
+    "samsung 990",
+    "990 pro",
+    "9100 pro"
+  ],
+  "peripheral_terms": [
+    "滑鼠",
+    "mouse",
+    "鍵盤",
+    "keyboard",
+    "耳機",
+    "headset",
+    "headphone",
+    "headphones",
+    "earbuds",
+    "airpods",
+    "螢幕",
+    "monitor",
+    "外接螢幕",
+    "顯示器",
+    "dock",
+    "擴充塢",
+    "hub",
+    "集線器",
+    "ssd",
+    "記憶體",
+    "ram",
+    "隨身碟",
+    "手機",
+    "phone",
+    "iphone",
+    "galaxy s",
+    "平板",
+    "ipad",
+    "tablet",
+    "路由器",
+    "router",
+    "搖桿",
+    "手把",
+    "controller",
+    "喇叭",
+    "speaker",
+    "webcam",
+    "麥克風",
+    "microphone",
+    "行動電源",
+    "power bank",
+    "外接盒",
+    "enclosure",
+    "nas",
+    "印表機",
+    "printer",
+    "電競椅",
+    "watch",
+    "手錶",
+    "vr",
+    "quest",
+    "充電器",
+    "charger",
+    "變壓器",
+    "adapter",
+    "充電線",
+    "傳輸線",
+    "cable",
+    "轉接頭",
+    "dongle"
+  ],
+  "own_reference": [
+    "這台",
+    "本機",
+    "這款",
+    "這部",
+    "此機",
+    "am6h",
+    "aorus",
+    "master 16",
+    "this laptop",
+    "this notebook",
+    "this model",
+    "this machine",
+    "it",
+    "它"
+  ]
+}
