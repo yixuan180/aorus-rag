@@ -1,0 +1,137 @@
+{
+ "env": {
+  "python": "3.11.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "gpu": "Tesla T4, 15360 MiB",
+  "backend": "llama.cpp:Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+  "backend_cfg": {
+   "n_ctx": 4096,
+   "n_gpu_layers": -1,
+   "flash_attn": true,
+   "kv_q8": false
+  },
+  "model_file_mib": 940.4,
+  "embedder": "hashed-ngram-2048",
+  "n_queries": 10,
+  "repeats": 3
+ },
+ "load_s": 1.17,
+ "memory": {
+  "vram_before_mib": 0.0,
+  "vram_after_load_mib": 1464.0,
+  "vram_peak_mib": 1484.0,
+  "rss_before_mib": 37.6,
+  "rss_peak_mib": 1296.4,
+  "budget_mib": 4096,
+  "fits_4gb": true
+ },
+ "moderation_on": {
+  "ttft_raw_ms": {
+   "mean": 193.34,
+   "p50": 187.21,
+   "p95": 228.87,
+   "n": 30
+  },
+  "ttft_ms": {
+   "mean": 394.1,
+   "p50": 435.58,
+   "p95": 535.53,
+   "n": 30
+  },
+  "tps": {
+   "mean": 93.05,
+   "p50": 92.54,
+   "p95": 104.61,
+   "n": 30
+  },
+  "gen_tokens": {
+   "mean": 40.83,
+   "p50": 32.0,
+   "p95": 70,
+   "n": 30
+  },
+  "input_mod_ms": {
+   "mean": 3.46,
+   "p50": 2.37,
+   "p95": 4.14,
+   "n": 30
+  },
+  "retrieval_ms": {
+   "mean": 2.56,
+   "p50": 1.3,
+   "p95": 7.76,
+   "n": 30
+  },
+  "output_guard_ms": {
+   "mean": 2.08,
+   "p50": 1.06,
+   "p95": 5.78,
+   "n": 30
+  },
+  "total_ms": {
+   "mean": 609.46,
+   "p50": 481.03,
+   "p95": 950.32,
+   "n": 30
+  },
+  "not_allowed": 0
+ },
+ "moderation_off": {
+  "ttft_raw_ms": {
+   "mean": 188.42,
+   "p50": 183.69,
+   "p95": 217.22,
+   "n": 30
+  },
+  "ttft_ms": {
+   "mean": 188.43,
+   "p50": 183.69,
+   "p95": 217.22,
+   "n": 30
+  },
+  "tps": {
+   "mean": 95.73,
+   "p50": 98.6,
+   "p95": 105.2,
+   "n": 30
+  },
+  "gen_tokens": {
+   "mean": 31.83,
+   "p50": 29.0,
+   "p95": 70,
+   "n": 30
+  },
+  "input_mod_ms": {
+   "mean": 0.0,
+   "p50": 0.0,
+   "p95": 0.0,
+   "n": 30
+  },
+  "retrieval_ms": {
+   "mean": 1.3,
+   "p50": 1.12,
+   "p95": 1.84,
+   "n": 30
+  },
+  "output_guard_ms": {
+   "mean": 0.0,
+   "p50": 0.0,
+   "p95": 0.0,
+   "n": 30
+  },
+  "total_ms": {
+   "mean": 503.31,
+   "p50": 526.53,
+   "p95": 815.06,
+   "n": 30
+  },
+  "not_allowed": 0
+ },
+ "moderation_overhead_ms": {
+  "ttft_shown": 205.67,
+  "ttft_raw": 4.92,
+  "total": 106.15,
+  "input_mod_mean": 3.46,
+  "output_guard_mean": 2.08
+ }
+}

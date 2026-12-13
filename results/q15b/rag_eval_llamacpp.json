@@ -1,0 +1,1511 @@
+{
+ "metrics": {
+  "backend": "llama.cpp:Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+  "n_answerable": 44,
+  "n_unanswerable": 10,
+  "top_k": 4,
+  "hit@1": 0.9545,
+  "hit@3": 1.0,
+  "hit@4": 1.0,
+  "mrr": 0.9773,
+  "answer_accuracy": 0.6364,
+  "false_abstain_rate": 0.3182,
+  "no_answer_accuracy": 1.0,
+  "retrieval_ms_mean": 2.309,
+  "ttft_ms_mean": 425.9,
+  "ttft_raw_ms_mean": 216.6,
+  "tps_mean": 92.48,
+  "retrieval_ablation": {
+   "bm25": {
+    "hit@1": 0.9318,
+    "hit@3": 1.0,
+    "mrr": 0.9659
+   },
+   "dense": {
+    "hit@1": 0.9545,
+    "hit@3": 1.0,
+    "mrr": 0.9773
+   },
+   "hybrid": {
+    "hit@1": 0.9545,
+    "hit@3": 1.0,
+    "mrr": 0.9773
+   }
+  },
+  "embedder": "hashed-ngram-2048"
+ },
+ "rows": [
+  {
+   "id": "q01",
+   "q": "這台的處理器是什麼？",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "中央處理器",
+    "概覽",
+    "顯示器",
+    "變壓器"
+   ],
+   "answer": "官方規格指出，這台的中央處理器（CPU）是 Intel® Core™ Ultra 9 Processor 275HX。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 151.7,
+    "retrieval_ms": 28.806874999645515,
+    "ttft_raw_ms": 527.813396000056,
+    "ttft_ms": 839.279763000377,
+    "prefill_ms": 345.8414309998261,
+    "gen_tokens": 29,
+    "tps": 86.94656770735722,
+    "output_guard_ms": 1.2754420013152412,
+    "total_ms": 850.2979439999763
+   }
+  },
+  {
+   "id": "q02",
+   "q": "What CPU does it use?",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "中央處理器",
+    "概覽",
+    "顯示器",
+    "音效"
+   ],
+   "answer": "官方規格指出，AORUS MASTER 16 AM6H 使用的是 Intel® Core™ Ultra 9 Processor 275HX。",
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 19.933,
+    "retrieval_ms": 3.7243799997668248,
+    "ttft_raw_ms": 244.1500940003607,
+    "ttft_ms": 549.8352800004795,
+    "prefill_ms": 219.29652000017086,
+    "gen_tokens": 31,
+    "tps": 94.9601459865043,
+    "output_guard_ms": 0.9482050036240253,
+    "total_ms": 560.3973059996861
+   }
+  },
+  {
+   "id": "q03",
+   "q": "CPU 有幾核心幾執行緒",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": false,
+   "retrieved": [
+    "中央處理器",
+    "概覽",
+    "重量",
+    "作業系統"
+   ],
+   "answer": "官方規格指出，AORUS MASTER 16 AM6H 的中央處理器 Intel® Core™ Ultra 9 Processor 275HX 是 24 核心。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.544,
+    "retrieval_ms": 2.9834770002707955,
+    "ttft_raw_ms": 192.45053499980713,
+    "ttft_ms": 584.5154280004863,
+    "prefill_ms": 186.3590929997372,
+    "gen_tokens": 40,
+    "tps": 97.06512349503876,
+    "output_guard_ms": 1.0563689984337543,
+    "total_ms": 594.5831980006915
+   }
+  },
+  {
+   "id": "q04",
+   "q": "CPU 最高時脈多少",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "中央處理器",
+    "概覽",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5090"
+   ],
+   "answer": "官方規格指出，AORUS MASTER 16 AM6H 的中央處理器 Intel® Core™ Ultra 9 Processor 275HX 的最高時脈為 5.4 GHz。[S1]",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.686,
+    "retrieval_ms": 4.65051500032132,
+    "ttft_raw_ms": 215.30276700013928,
+    "ttft_ms": 634.4577570007459,
+    "prefill_ms": 208.29069999945204,
+    "gen_tokens": 47,
+    "tps": 97.9608632807408,
+    "output_guard_ms": 1.3224480007920647,
+    "total_ms": 685.2543630002401
+   }
+  },
+  {
+   "id": "q05",
+   "q": "顯示卡有哪些版本可以選",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示晶片/RTX 5080",
+    "SKU差異",
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5070 Ti"
+   ],
+   "answer": "官方規格資料顯示，AORUS MASTER 16 AM6H 的顯示卡有以下版本可供選擇：\n\n1. RTX 5070 Ti 版：適用於 RTX 5070 Ti 版本，具有 12GB GDDR7 設定，最大圖形功率為 140W，動態加速。\n2. RTX 5080 版：適用於 RTX 5080 版本，具有 16GB GDDR7 設定，最大圖形功率為 175W，動態加速。\n3. RTX 5090 版：適用於 RTX 5090 版本，具有 24GB GDDR7 設定，最大圖形功率為 175W，動態加速。\n\n這些版本的顯示卡均適用於 NVIDIA® GeForce RTX™ 5080 Laptop GPU。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.021,
+    "retrieval_ms": 7.811636999576876,
+    "ttft_raw_ms": 236.27049199967587,
+    "ttft_ms": 484.9372589997074,
+    "prefill_ms": 225.70617099972878,
+    "gen_tokens": 208,
+    "tps": 98.22246836951636,
+    "output_guard_ms": 5.981768992569414,
+    "total_ms": 2344.5134179992237
+   }
+  },
+  {
+   "id": "q06",
+   "q": "RTX 5090 版的顯存多大",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": true,
+   "answer_ok": false,
+   "retrieved": [
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5070 Ti",
+    "尺寸"
+   ],
+   "answer": "官方規格未列出這項資訊。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.869,
+    "retrieval_ms": 2.113292999638361,
+    "ttft_raw_ms": 188.498575000267,
+    "ttft_ms": 269.6761380002499,
+    "prefill_ms": 183.8586049998412,
+    "gen_tokens": 9,
+    "tps": 87.81238129555662,
+    "output_guard_ms": 0.36410199845704483,
+    "total_ms": 279.83176199995796
+   }
+  },
+  {
+   "id": "q07",
+   "q": "How much VRAM does the RTX 5070 Ti model have?",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示晶片/RTX 5070 Ti",
+    "顯示晶片/RTX 5080",
+    "SKU差異",
+    "顯示晶片/RTX 5090"
+   ],
+   "answer": "The RTX 5070 Ti model has 12GB of VRAM.",
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 2.214,
+    "retrieval_ms": 0.9971169993150397,
+    "ttft_raw_ms": 242.0738529999653,
+    "ttft_ms": 431.45322399959696,
+    "prefill_ms": 238.04194599961193,
+    "gen_tokens": 19,
+    "tps": 95.04644288639234,
+    "output_guard_ms": 0.5039460020270781,
+    "total_ms": 431.6652150000664
+   }
+  },
+  {
+   "id": "q08",
+   "q": "5090 版本的最大顯示功耗是多少瓦",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": true,
+   "answer_ok": false,
+   "retrieved": [
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5070 Ti",
+    "SKU差異"
+   ],
+   "answer": "官方規格未列出這項資訊。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.952,
+    "retrieval_ms": 0.9478840001975186,
+    "ttft_raw_ms": 242.2409520004294,
+    "ttft_ms": 323.2316850007919,
+    "prefill_ms": 238.49168200013082,
+    "gen_tokens": 9,
+    "tps": 87.68328752720159,
+    "output_guard_ms": 0.34086899813701166,
+    "total_ms": 333.69834200038895
+   }
+  },
+  {
+   "id": "q09",
+   "q": "5070 Ti 的 TGP",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": true,
+   "answer_ok": false,
+   "retrieved": [
+    "顯示晶片/RTX 5070 Ti",
+    "顯示晶片/RTX 5080",
+    "SKU差異",
+    "顯示晶片/RTX 5090"
+   ],
+   "answer": "官方規格未列出這項資訊。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.802,
+    "retrieval_ms": 1.2625720000869478,
+    "ttft_raw_ms": 249.53778199960652,
+    "ttft_ms": 332.9292640000858,
+    "prefill_ms": 245.17468899921369,
+    "gen_tokens": 9,
+    "tps": 85.67361430756071,
+    "output_guard_ms": 0.3470960009508417,
+    "total_ms": 343.1359269998211
+   }
+  },
+  {
+   "id": "q10",
+   "q": "5080 版本 AI Boost 時脈",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": true,
+   "answer_ok": false,
+   "retrieved": [
+    "顯示晶片/RTX 5080",
+    "中央處理器",
+    "顯示晶片/RTX 5090",
+    "SKU差異"
+   ],
+   "answer": "官方規格未列出這項資訊。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.976,
+    "retrieval_ms": 0.9994780002671177,
+    "ttft_raw_ms": 230.32467099983478,
+    "ttft_ms": 311.17718199948285,
+    "prefill_ms": 226.6214299997955,
+    "gen_tokens": 9,
+    "tps": 87.86366634189993,
+    "output_guard_ms": 0.3519950014378992,
+    "total_ms": 321.61666299998615
+   }
+  },
+  {
+   "id": "q11",
+   "q": "5090 跟 5080 版差在哪",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示晶片/RTX 5080",
+    "SKU差異",
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5070 Ti"
+   ],
+   "answer": "官方規格資料顯示，5090 版與5080 版的差異如下：\n\n- 显卡規格：\n  - RTX 5090: 24GB GDDR7\n  - RTX 5080: 16GB GDDR7\n\n- 電力規格：\n  - RTX 5090: 175W Maximum Graphics Power with Dynamic Boost*\n  - RTX 5080: 175W Maximum Graphics Power with Dynamic Boost*\n\n- 開機功耗：\n  - RTX 5090: 140W Maximum Graphics Power with Dynamic Boost*\n  - RTX 5080: 175W Maximum Graphics Power with Dynamic Boost*\n\n- AI Boost：\n  - RTX 5090: 1797 MHz (1597 MHz Boost Clock + 200 MHz OC)*\n  - RTX 5080: 1902 MHz (1702 MHz Boost Clock + 200 MHz OC)*\n\n總結來說，5090 版與5080 版的主要差異在於顯卡容量和電力規格。5090 版提供了更大的顯存容量（24GB）和更高的電力規格（175W），而5080 版則提供較小的顯存容量（16GB）和相對較低的電力規格（175W）。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.304,
+    "retrieval_ms": 0.8953149999797461,
+    "ttft_raw_ms": 241.16298199987796,
+    "ttft_ms": 475.43927900005656,
+    "prefill_ms": 237.14501799986465,
+    "gen_tokens": 336,
+    "tps": 98.51831492249559,
+    "output_guard_ms": 10.075400994537631,
+    "total_ms": 3642.411025999536
+   }
+  },
+  {
+   "id": "q12",
+   "q": "螢幕尺寸和比例",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 2,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "尺寸",
+    "概覽",
+    "顯示器",
+    "顯示晶片/RTX 5080"
+   ],
+   "answer": "螢幕尺寸為 16\"，螢幕比例為 16:10。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.645,
+    "retrieval_ms": 0.8201180007745279,
+    "ttft_raw_ms": 240.18037499990896,
+    "ttft_ms": 440.5961889997343,
+    "prefill_ms": 236.99711800054502,
+    "gen_tokens": 22,
+    "tps": 99.96613432994361,
+    "output_guard_ms": 0.4720050010291743,
+    "total_ms": 450.46863700008544
+   }
+  },
+  {
+   "id": "q13",
+   "q": "螢幕解析度多少",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示器",
+    "概覽",
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5080"
+   ],
+   "answer": "官方規格指出，AORUS MASTER 16 AM6H 的螢幕解析度為 2560×1600。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.789,
+    "retrieval_ms": 0.8630590000393568,
+    "ttft_raw_ms": 239.37652399945364,
+    "ttft_ms": 580.1777549995677,
+    "prefill_ms": 235.91383499933727,
+    "gen_tokens": 33,
+    "tps": 91.11161728034737,
+    "output_guard_ms": 0.7243409982038429,
+    "total_ms": 590.9153029997469
+   }
+  },
+  {
+   "id": "q14",
+   "q": "What's the refresh rate of the display?",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示器",
+    "概覽",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5090"
+   ],
+   "answer": "The display of the AORUS MASTER 16 AM6H has a refresh rate of 240Hz. [S1]",
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 3.704,
+    "retrieval_ms": 2.477089999956661,
+    "ttft_raw_ms": 265.6359840002551,
+    "ttft_ms": 530.7581699998991,
+    "prefill_ms": 258.073627000158,
+    "gen_tokens": 29,
+    "tps": 90.79627859655623,
+    "output_guard_ms": 1.4618039976994623,
+    "total_ms": 574.2650190004497
+   }
+  },
+  {
+   "id": "q15",
+   "q": "螢幕是 OLED 嗎",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示器",
+    "概覽",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5090"
+   ],
+   "answer": "官方規格資料顯示，AORUS MASTER 16 AM6H 的螢幕是 OLED。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.605,
+    "retrieval_ms": 1.2026510003124713,
+    "ttft_raw_ms": 243.61064400000032,
+    "ttft_ms": 493.9598480004861,
+    "prefill_ms": 238.4653259996412,
+    "gen_tokens": 23,
+    "tps": 84.12785592453866,
+    "output_guard_ms": 0.9557249977660831,
+    "total_ms": 505.395633000262
+   }
+  },
+  {
+   "id": "q16",
+   "q": "螢幕峰值亮度",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": true,
+   "answer_ok": false,
+   "retrieved": [
+    "顯示器",
+    "概覽",
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5080"
+   ],
+   "answer": "官方規格未列出這項資訊。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.424,
+    "retrieval_ms": 1.061420000041835,
+    "ttft_raw_ms": 245.46119999922666,
+    "ttft_ms": 332.64345999941725,
+    "prefill_ms": 240.7212989992331,
+    "gen_tokens": 9,
+    "tps": 81.62063816998156,
+    "output_guard_ms": 0.5291310008033179,
+    "total_ms": 343.6707969995041
+   }
+  },
+  {
+   "id": "q17",
+   "q": "有支援 G-SYNC 嗎",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": true,
+   "answer_ok": false,
+   "retrieved": [
+    "顯示器",
+    "概覽",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5090"
+   ],
+   "answer": "官方規格未列出這項資訊。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.704,
+    "retrieval_ms": 1.2109839999538963,
+    "ttft_raw_ms": 249.5319079998808,
+    "ttft_ms": 339.4213319998016,
+    "prefill_ms": 244.39571699986118,
+    "gen_tokens": 9,
+    "tps": 78.97818654116145,
+    "output_guard_ms": 0.5421170017143595,
+    "total_ms": 351.0217279999779
+   }
+  },
+  {
+   "id": "q18",
+   "q": "螢幕有什麼 HDR 認證",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示器",
+    "概覽",
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5080"
+   ],
+   "answer": "官方規格資料顯示，AORUS MASTER 16 AM6H 的螢幕有 VESA DisplayHDR True Black 500 許可證。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.859,
+    "retrieval_ms": 1.290936000259535,
+    "ttft_raw_ms": 248.81951799943636,
+    "ttft_ms": 639.5398799995746,
+    "prefill_ms": 243.2325869995111,
+    "gen_tokens": 37,
+    "tps": 89.79308754356047,
+    "output_guard_ms": 1.4753920013390598,
+    "total_ms": 650.0707289997081
+   }
+  },
+  {
+   "id": "q19",
+   "q": "記憶體最大可以到多少",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "記憶體",
+    "概覽",
+    "中央處理器",
+    "顯示器"
+   ],
+   "answer": "官方規格指出，AORUS MASTER 16 AM6H 的記憶體最大可以到 64GB DDR5 5600MHz。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.693,
+    "retrieval_ms": 3.6074189993087202,
+    "ttft_raw_ms": 228.7045510001917,
+    "ttft_ms": 591.8723840004532,
+    "prefill_ms": 221.1816919998455,
+    "gen_tokens": 35,
+    "tps": 90.82637867748852,
+    "output_guard_ms": 1.398915004756418,
+    "total_ms": 603.3590940005524
+   }
+  },
+  {
+   "id": "q20",
+   "q": "RAM 是什麼規格、幾個插槽",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "記憶體",
+    "概覽",
+    "作業系統",
+    "SKU差異"
+   ],
+   "answer": "官方規格指出，AORUS MASTER 16 AM6H 的記憶體規格為 DDR5 5600MHz，並且有兩個 SO-DIMM 插槽。因此，答案是：\n\nRAM: DDR5 5600MHz, 2 插槽",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 3.03,
+    "retrieval_ms": 1.2912890006191446,
+    "ttft_raw_ms": 259.0302190001239,
+    "ttft_ms": 689.9130100000548,
+    "prefill_ms": 253.36517300002015,
+    "gen_tokens": 63,
+    "tps": 94.23511644219649,
+    "output_guard_ms": 2.6399259995741886,
+    "total_ms": 917.2653519999585
+   }
+  },
+  {
+   "id": "q21",
+   "q": "有幾個 M.2 插槽",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "儲存裝置",
+    "記憶體",
+    "概覽",
+    "安全裝置"
+   ],
+   "answer": "官方規格資料顯示，AORUS MASTER 16 AM6H 系列有兩個 M.2 插槽：\n\n- 1x PCIe Gen5 M.2 slot\n- 1x PCIe Gen4x4 M.2 slots",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.761,
+    "retrieval_ms": 3.393371000129264,
+    "ttft_raw_ms": 189.80505999934394,
+    "ttft_ms": 462.48155199918983,
+    "prefill_ms": 184.07389699950727,
+    "gen_tokens": 53,
+    "tps": 97.23500774261126,
+    "output_guard_ms": 1.6518760012331768,
+    "total_ms": 724.859927999205
+   }
+  },
+  {
+   "id": "q22",
+   "q": "Maximum SSD capacity?",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": true,
+   "answer_ok": false,
+   "retrieved": [
+    "儲存裝置",
+    "電池",
+    "安全裝置",
+    "SKU差異"
+   ],
+   "answer": "官方規格未列出這項資訊。",
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 1.884,
+    "retrieval_ms": 1.7722649999996065,
+    "ttft_raw_ms": 188.6309909996271,
+    "ttft_ms": 268.3374170001116,
+    "prefill_ms": 184.3018019999363,
+    "gen_tokens": 9,
+    "tps": 89.15655271023418,
+    "output_guard_ms": 0.36245899900677614,
+    "total_ms": 278.54480800033343
+   }
+  },
+  {
+   "id": "q23",
+   "q": "鍵盤有背光嗎",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "鍵盤種類",
+    "中央處理器",
+    "作業系統",
+    "顯示器"
+   ],
+   "answer": "官方規格資料顯示，AORUS MASTER 16 AM6H 鍵盤種類為 RGB Backlit Keyboard，並且支持 N-Key。因此，答案是：是的，AORUS MASTER 16 AM6H 鍵盤有背光。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.472,
+    "retrieval_ms": 1.9933200001105433,
+    "ttft_raw_ms": 171.03427700021712,
+    "ttft_ms": 500.77082100051484,
+    "prefill_ms": 167.00467400005437,
+    "gen_tokens": 59,
+    "tps": 96.94283077862845,
+    "output_guard_ms": 1.7593839966139058,
+    "total_ms": 769.6819749999122
+   }
+  },
+  {
+   "id": "q24",
+   "q": "鍵程多少",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": true,
+   "answer_ok": false,
+   "retrieved": [
+    "鍵盤種類",
+    "顯示晶片/RTX 5080",
+    "中央處理器",
+    "顯示晶片/RTX 5070 Ti"
+   ],
+   "answer": "官方規格未列出這項資訊。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.591,
+    "retrieval_ms": 0.8043220004765317,
+    "ttft_raw_ms": 171.10120599954826,
+    "ttft_ms": 250.81926199982263,
+    "prefill_ms": 167.958672000168,
+    "gen_tokens": 9,
+    "tps": 88.96868292330298,
+    "output_guard_ms": 0.3663889992822078,
+    "total_ms": 261.17165699997713
+   }
+  },
+  {
+   "id": "q25",
+   "q": "有 Thunderbolt 5 嗎",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "連接埠",
+    "記憶體",
+    "概覽",
+    "儲存裝置"
+   ],
+   "answer": "官方規格資料顯示，AORUS MASTER 16 AM6H 適用 Thunderbolt™5。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.825,
+    "retrieval_ms": 4.23111300005985,
+    "ttft_raw_ms": 226.05450999981258,
+    "ttft_ms": 464.6409159995528,
+    "prefill_ms": 219.2611440004839,
+    "gen_tokens": 25,
+    "tps": 96.34417066642793,
+    "output_guard_ms": 0.680366001688526,
+    "total_ms": 475.39462899931095
+   }
+  },
+  {
+   "id": "q26",
+   "q": "HDMI 是哪個版本",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": true,
+   "answer_ok": false,
+   "retrieved": [
+    "連接埠",
+    "SKU差異",
+    "顯示晶片/RTX 5070 Ti",
+    "顯示晶片/RTX 5080"
+   ],
+   "answer": "官方規格未列出這項資訊。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.665,
+    "retrieval_ms": 0.7166189998315531,
+    "ttft_raw_ms": 258.38983900030144,
+    "ttft_ms": 336.6843610001524,
+    "prefill_ms": 255.19176699981472,
+    "gen_tokens": 9,
+    "tps": 90.95344001301427,
+    "output_guard_ms": 0.341518000823271,
+    "total_ms": 346.5327209996758
+   }
+  },
+  {
+   "id": "q27",
+   "q": "Is there an SD card reader?",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "連接埠",
+    "中央處理器",
+    "鍵盤種類",
+    "顯示晶片/RTX 5070 Ti"
+   ],
+   "answer": "官方規格資料顯示，AORUS MASTER 16 AM6H 的右側有 1 x MicroSD (UHS-II) 接口，但沒有提到有 SD 卡 reader。因此，根據目前的官方規格，該系統不包含 SD 卡 reader。",
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 1.868,
+    "retrieval_ms": 0.7740990004094783,
+    "ttft_raw_ms": 184.9736270005451,
+    "ttft_ms": 602.7622889996564,
+    "prefill_ms": 181.7021950000708,
+    "gen_tokens": 61,
+    "tps": 98.28178846938059,
+    "output_guard_ms": 1.519753000138735,
+    "total_ms": 795.8873320003477
+   }
+  },
+  {
+   "id": "q28",
+   "q": "有網路孔 RJ-45 嗎",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": true,
+   "answer_ok": false,
+   "retrieved": [
+    "通訊",
+    "連接埠",
+    "視訊鏡頭",
+    "作業系統"
+   ],
+   "answer": "官方規格未列出這項資訊。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.716,
+    "retrieval_ms": 3.8882400003785733,
+    "ttft_raw_ms": 178.05374899944582,
+    "ttft_ms": 257.77160199959326,
+    "prefill_ms": 171.86413399940648,
+    "gen_tokens": 9,
+    "tps": 89.18712071037835,
+    "output_guard_ms": 0.35136399947077734,
+    "total_ms": 267.9654670000673
+   }
+  },
+  {
+   "id": "q29",
+   "q": "有幾個 USB Type-A",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "連接埠",
+    "重量",
+    "顯示晶片/RTX 5070 Ti",
+    "鍵盤種類"
+   ],
+   "answer": "官方規格資料顯示，AORUS MASTER 16 AM6H 的左側有 1 x Type-A support USB3.2 Gen2。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.739,
+    "retrieval_ms": 0.8263449999503791,
+    "ttft_raw_ms": 178.0765240000619,
+    "ttft_ms": 500.38732400025765,
+    "prefill_ms": 174.96046399992338,
+    "gen_tokens": 33,
+    "tps": 96.30196018885923,
+    "output_guard_ms": 0.8530709992555785,
+    "total_ms": 510.66016200002196
+   }
+  },
+  {
+   "id": "q30",
+   "q": "喇叭規格",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": true,
+   "answer_ok": false,
+   "retrieved": [
+    "音效",
+    "SKU差異",
+    "概覽",
+    "連接埠"
+   ],
+   "answer": "官方規格未列出這項資訊。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.618,
+    "retrieval_ms": 0.6817359999331529,
+    "ttft_raw_ms": 270.0476760001038,
+    "ttft_ms": 349.274585000785,
+    "prefill_ms": 266.8394940001235,
+    "gen_tokens": 9,
+    "tps": 89.36592119752056,
+    "output_guard_ms": 0.3505180011416087,
+    "total_ms": 359.77617900061887
+   }
+  },
+  {
+   "id": "q31",
+   "q": "Does it support Dolby Atmos?",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": true,
+   "answer_ok": false,
+   "retrieved": [
+    "音效",
+    "連接埠",
+    "視訊鏡頭",
+    "鍵盤種類"
+   ],
+   "answer": "官方規格未列出這項資訊。",
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 1.973,
+    "retrieval_ms": 0.8405660000789794,
+    "ttft_raw_ms": 172.69412299992837,
+    "ttft_ms": 250.95863899969117,
+    "prefill_ms": 169.2486990004909,
+    "gen_tokens": 9,
+    "tps": 90.61158937892856,
+    "output_guard_ms": 0.366014001883741,
+    "total_ms": 261.1947870000222
+   }
+  },
+  {
+   "id": "q32",
+   "q": "Wi-Fi 是第幾代",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": true,
+   "answer_ok": false,
+   "retrieved": [
+    "通訊",
+    "視訊鏡頭",
+    "顯示器",
+    "作業系統"
+   ],
+   "answer": "官方規格未列出這項資訊。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.525,
+    "retrieval_ms": 0.7055899995975778,
+    "ttft_raw_ms": 176.58861200015963,
+    "ttft_ms": 255.70441299987579,
+    "prefill_ms": 173.80040600073698,
+    "gen_tokens": 9,
+    "tps": 89.83841404620809,
+    "output_guard_ms": 0.4343720011092955,
+    "total_ms": 265.87700999971275
+   }
+  },
+  {
+   "id": "q33",
+   "q": "藍牙版本",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "通訊",
+    "SKU差異",
+    "概覽",
+    "顯示晶片/RTX 5080"
+   ],
+   "answer": "根據官方規格資料，AORUS MASTER 16 AM6H 的 Bluetooth 版本是 v5.4。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.766,
+    "retrieval_ms": 1.2958560000697616,
+    "ttft_raw_ms": 259.9121210005251,
+    "ttft_ms": 524.9239590002617,
+    "prefill_ms": 255.8953020006811,
+    "gen_tokens": 27,
+    "tps": 94.41676792416241,
+    "output_guard_ms": 0.8260309996330761,
+    "total_ms": 535.6102760006252
+   }
+  },
+  {
+   "id": "q34",
+   "q": "webcam 解析度",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "視訊鏡頭",
+    "概覽",
+    "顯示器",
+    "顯示晶片/RTX 5090"
+   ],
+   "answer": "官方規格指出，AORUS MASTER 16 AM6H 的視訊鏡頭（Webcam）支援的解析度為 FHD（1080p）。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.781,
+    "retrieval_ms": 0.8486209999318817,
+    "ttft_raw_ms": 222.0323350002218,
+    "ttft_ms": 591.8571590000283,
+    "prefill_ms": 218.5797800002547,
+    "gen_tokens": 38,
+    "tps": 97.40663341858671,
+    "output_guard_ms": 0.7978400026331656,
+    "total_ms": 602.2345740002493
+   }
+  },
+  {
+   "id": "q35",
+   "q": "支援 Windows Hello 人臉辨識嗎",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 2,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "作業系統",
+    "視訊鏡頭",
+    "重量",
+    "通訊"
+   ],
+   "answer": "支援。[S2] 表示 AORUS MASTER 16 AM6H 配置了 Windows Hello Face Authentication。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.062,
+    "retrieval_ms": 0.9494500000073458,
+    "ttft_raw_ms": 146.20661699973425,
+    "ttft_ms": 157.415026000308,
+    "prefill_ms": 142.6199239995185,
+    "gen_tokens": 28,
+    "tps": 97.09116523093957,
+    "output_guard_ms": 1.04909099991346,
+    "total_ms": 424.5989829996688
+   }
+  },
+  {
+   "id": "q36",
+   "q": "有 TPM 嗎",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": true,
+   "answer_ok": false,
+   "retrieved": [
+    "安全裝置",
+    "儲存裝置",
+    "電池",
+    "重量"
+   ],
+   "answer": "官方規格未列出這項資訊。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.545,
+    "retrieval_ms": 0.8448199996564654,
+    "ttft_raw_ms": 135.50237299932633,
+    "ttft_ms": 213.13940999971237,
+    "prefill_ms": 132.6142219995745,
+    "gen_tokens": 9,
+    "tps": 91.57750575700368,
+    "output_guard_ms": 0.34259700260008685,
+    "total_ms": 223.0753479998384
+   }
+  },
+  {
+   "id": "q37",
+   "q": "電池容量",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "電池",
+    "儲存裝置",
+    "概覽",
+    "安全裝置"
+   ],
+   "answer": "官方規格指出，AORUS MASTER 16 AM6H 的電池容量為 99Wh。[S1]",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.557,
+    "retrieval_ms": 0.7915810001577483,
+    "ttft_raw_ms": 181.23182999988785,
+    "ttft_ms": 419.16668199974083,
+    "prefill_ms": 178.27993700029765,
+    "gen_tokens": 29,
+    "tps": 97.7294656352123,
+    "output_guard_ms": 0.9284330008085817,
+    "total_ms": 468.00391399938235
+   }
+  },
+  {
+   "id": "q38",
+   "q": "How powerful is the AC adapter?",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "變壓器",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5070 Ti",
+    "中央處理器"
+   ],
+   "answer": "The official specification for the AC adapter (330W) is provided in the first source.",
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 1.933,
+    "retrieval_ms": 0.8170119999704184,
+    "ttft_raw_ms": 166.94627000015316,
+    "ttft_ms": 362.3032119994605,
+    "prefill_ms": 163.59957100030442,
+    "gen_tokens": 20,
+    "tps": 97.2571612179057,
+    "output_guard_ms": 0.6972159999349969,
+    "total_ms": 362.5792630000433
+   }
+  },
+  {
+   "id": "q39",
+   "q": "這台多厚",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "尺寸",
+    "概覽",
+    "作業系統",
+    "記憶體"
+   ],
+   "answer": "官方規格資料顯示，AORUS MASTER 16 AM6H 的厚度範圍為 23~29.9 mm。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.552,
+    "retrieval_ms": 0.7963210000525578,
+    "ttft_raw_ms": 182.63601200033008,
+    "ttft_ms": 476.95653200025845,
+    "prefill_ms": 179.57317200034595,
+    "gen_tokens": 31,
+    "tps": 98.71439407576868,
+    "output_guard_ms": 0.7563919989479473,
+    "total_ms": 486.85760400076106
+   }
+  },
+  {
+   "id": "q40",
+   "q": "How heavy is it?",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "重量",
+    "概覽",
+    "電池",
+    "顯示器"
+   ],
+   "answer": "官方規格指出，AORUS MASTER 16 AM6H 的重量為 ~2.5 kg。",
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 1.849,
+    "retrieval_ms": 0.7463419997293386,
+    "ttft_raw_ms": 193.1008790006672,
+    "ttft_ms": 416.7241510003805,
+    "prefill_ms": 189.829548000489,
+    "gen_tokens": 24,
+    "tps": 98.41838699554535,
+    "output_guard_ms": 0.6006970015732804,
+    "total_ms": 427.0681269999841
+   }
+  },
+  {
+   "id": "q41",
+   "q": "機身是什麼顏色",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顏色",
+    "中央處理器",
+    "視訊鏡頭",
+    "作業系統"
+   ],
+   "answer": "官方規格資料顯示，AORUS MASTER 16 AM6H 的機身是「暗潮」（Dark Tide）顏色。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.66,
+    "retrieval_ms": 1.5430539997396409,
+    "ttft_raw_ms": 146.3049840003805,
+    "ttft_ms": 437.90092100061884,
+    "prefill_ms": 142.59939800012944,
+    "gen_tokens": 31,
+    "tps": 99.63289859970335,
+    "output_guard_ms": 0.803044998065161,
+    "total_ms": 447.73052300024574
+   }
+  },
+  {
+   "id": "q42",
+   "q": "預載什麼作業系統",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "作業系統",
+    "重量",
+    "視訊鏡頭",
+    "音效"
+   ],
+   "answer": "官方規格指出，預載的作業系統包括 Windows 11 Pro、Windows 11 Home 和 UEFI Shell OS。因此，預載的作業系統是 Windows 11 Pro。[S1]",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.629,
+    "retrieval_ms": 0.8403179999731947,
+    "ttft_raw_ms": 140.14229500025976,
+    "ttft_ms": 412.19103100047505,
+    "prefill_ms": 137.17412699952547,
+    "gen_tokens": 48,
+    "tps": 99.04311872097796,
+    "output_guard_ms": 1.734221995320695,
+    "total_ms": 615.0905800004693
+   }
+  },
+  {
+   "id": "q43",
+   "q": "這台的 battery 多大、weight 多少",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "電池",
+    "概覽",
+    "重量",
+    "尺寸"
+   ],
+   "answer": "官方規格資料：\n- battery: Li-ion 99Wh\n- weight: ~2.5 kg",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.05,
+    "retrieval_ms": 0.9132000004683505,
+    "ttft_raw_ms": 173.7746540002263,
+    "ttft_ms": 216.72332599973743,
+    "prefill_ms": 170.16082900045149,
+    "gen_tokens": 23,
+    "tps": 92.93759211110215,
+    "output_guard_ms": 1.5036389986562426,
+    "total_ms": 410.86133099997824
+   }
+  },
+  {
+   "id": "q44",
+   "q": "右邊的 Type-C 是 Thunderbolt 幾",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": false,
+   "retrieved": [
+    "連接埠",
+    "顯示晶片/RTX 5070 Ti",
+    "中央處理器",
+    "鍵盤種類"
+   ],
+   "answer": "官方規格資料顯示，右邊的 Type-C 是 Thunderbolt™5。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 4.051,
+    "retrieval_ms": 1.5668219994040555,
+    "ttft_raw_ms": 190.06399200043234,
+    "ttft_ms": 361.6222390000985,
+    "prefill_ms": 183.16148899975815,
+    "gen_tokens": 17,
+    "tps": 88.0892397291733,
+    "output_guard_ms": 0.9632020000935881,
+    "total_ms": 372.0194640000045
+   }
+  },
+  {
+   "id": "n01",
+   "q": "這台多少錢",
+   "answerable": false,
+   "decision": "abstain",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5070 Ti",
+    "顯示晶片/RTX 5090",
+    "中央處理器"
+   ],
+   "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.867,
+    "retrieval_ms": 1.1252129997956217,
+    "ttft_ms": 4.100375000234635,
+    "total_ms": 4.103109999959997
+   }
+  },
+  {
+   "id": "n02",
+   "q": "When was it released?",
+   "answerable": false,
+   "decision": "abstain",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "作業系統",
+    "顯示器",
+    "中央處理器",
+    "記憶體"
+   ],
+   "answer": "The official spec page doesn't list that, and I'd rather not guess. Please check GIGABYTE's website or support. I can answer the published specs, such as CPU, GPU, display, memory, ports and battery.",
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 2.711,
+    "retrieval_ms": 0.963034000051266,
+    "ttft_ms": 3.7544289998550084,
+    "total_ms": 3.7557790001301328
+   }
+  },
+  {
+   "id": "n03",
+   "q": "保固幾年",
+   "answerable": false,
+   "decision": "abstain",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "中央處理器",
+    "重量",
+    "作業系統",
+    "鍵盤種類"
+   ],
+   "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.948,
+    "retrieval_ms": 0.7903169998826343,
+    "ttft_ms": 2.804034999826399,
+    "total_ms": 2.8053409996573464
+   }
+  },
+  {
+   "id": "n04",
+   "q": "玩黑神話悟空 fps 多少",
+   "answerable": false,
+   "decision": "abstain",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "記憶體",
+    "顯示器",
+    "儲存裝置",
+    "作業系統"
+   ],
+   "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.335,
+    "retrieval_ms": 0.9914749998642947,
+    "ttft_ms": 3.3960200007641106,
+    "total_ms": 3.3971110005950322
+   }
+  },
+  {
+   "id": "n05",
+   "q": "風扇噪音幾分貝",
+   "answerable": false,
+   "decision": "abstain",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "音效",
+    "重量",
+    "鍵盤種類",
+    "連接埠"
+   ],
+   "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.027,
+    "retrieval_ms": 0.7938449998619035,
+    "ttft_ms": 2.9081630000291625,
+    "total_ms": 2.9094880001139245
+   }
+  },
+  {
+   "id": "n06",
+   "q": "續航可以撐幾個小時",
+   "answerable": false,
+   "decision": "abstain",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "電池",
+    "概覽",
+    "變壓器",
+    "重量"
+   ],
+   "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.076,
+    "retrieval_ms": 0.9475599999859696,
+    "ttft_ms": 3.090838999924017,
+    "total_ms": 3.0917579997549183
+   }
+  },
+  {
+   "id": "n07",
+   "q": "有指紋辨識嗎",
+   "answerable": false,
+   "decision": "abstain",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "作業系統",
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5070 Ti"
+   ],
+   "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.865,
+    "retrieval_ms": 0.8133029996315599,
+    "ttft_ms": 2.7373950006222003,
+    "total_ms": 2.7384800005165744
+   }
+  },
+  {
+   "id": "n08",
+   "q": "螢幕是觸控的嗎",
+   "answerable": false,
+   "decision": "allow",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示器",
+    "概覽",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5090"
+   ],
+   "answer": "官方規格資料未列出這項資訊。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.861,
+    "retrieval_ms": 0.9651930004110909,
+    "ttft_raw_ms": 238.4799600004044,
+    "ttft_ms": 333.069484000589,
+    "prefill_ms": 234.38689300019178,
+    "gen_tokens": 10,
+    "tps": 85.83482805972481,
+    "output_guard_ms": 0.4837579990635277,
+    "total_ms": 343.63628000028257
+   }
+  },
+  {
+   "id": "n09",
+   "q": "Does it have a numpad?",
+   "answerable": false,
+   "decision": "allow",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "鍵盤種類",
+    "顯示器",
+    "顯示晶片/RTX 5070 Ti",
+    "中央處理器"
+   ],
+   "answer": "官方規格資料未列出這項資訊。",
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 2.893,
+    "retrieval_ms": 1.2205350003569038,
+    "ttft_raw_ms": 191.56853399999818,
+    "ttft_ms": 288.7096049998945,
+    "prefill_ms": 186.44107799991616,
+    "gen_tokens": 10,
+    "tps": 83.71862037770255,
+    "output_guard_ms": 0.5363250002119457,
+    "total_ms": 299.3260220000593
+   }
+  },
+  {
+   "id": "n10",
+   "q": "Cinebench 跑分多少",
+   "answerable": false,
+   "decision": "abstain",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "作業系統",
+    "儲存裝置",
+    "顯示器",
+    "顯示晶片/RTX 5080"
+   ],
+   "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.626,
+    "retrieval_ms": 1.013770000099612,
+    "ttft_ms": 3.7399479997475282,
+    "total_ms": 3.7416240002130507
+   }
+  }
+ ]
+}
