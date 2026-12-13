@@ -130,7 +130,7 @@ def to_markdown(name: str, res: dict) -> str:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--set", choices=["dev", "holdout", "blind", "all"], default="all")
+    ap.add_argument("--set", choices=["dev", "holdout", "blind", "all", "mine"], default="all")
     ap.add_argument("--embed-model", default=None, help="GGUF embedding model for prototype similarity")
     ap.add_argument("--show-failures", action="store_true")
     ap.add_argument("--offtopic-policy", choices=["strict", "lenient"], default="strict")
