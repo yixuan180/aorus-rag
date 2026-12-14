@@ -68,7 +68,7 @@ def main(argv=None) -> int:
                      "rank": rank, "abstained": abstained,
                      "answer_ok": (kw_ok(r.answer, c["answer_keywords"]) and not abstained) if c["answerable"] else abstained,
                      "retrieved": [x["key"] + ("/" + x["sku"] if x["sku"] != "all" else "") for x in r.retrieved],
-                     "answer": r.answer, "timings": r.timings})
+                     "answer": r.answer, "output_events": r.output_events, "timings": r.timings})
 
     ans = [x for x in rows if x["answerable"]]
     non = [x for x in rows if not x["answerable"]]
