@@ -31,13 +31,13 @@ dependencies = [
     { name = "numpy", version = "2.2.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.11.*'" },
     { name = "numpy", version = "2.5.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
+    { name = "psutil" },
 ]
 
 [package.optional-dependencies]
 llm = [
     { name = "huggingface-hub" },
     { name = "llama-cpp-python" },
-    { name = "psutil" },
 ]
 
 [package.dev-dependencies]
@@ -51,7 +51,7 @@ requires-dist = [
     { name = "huggingface-hub", marker = "extra == 'llm'", specifier = ">=0.24" },
     { name = "llama-cpp-python", marker = "extra == 'llm'", specifier = ">=0.3.2" },
     { name = "numpy", specifier = ">=1.26" },
-    { name = "psutil", marker = "extra == 'llm'", specifier = ">=5.9" },
+    { name = "psutil", specifier = ">=5.9" },
 ]
 provides-extras = ["llm"]
 

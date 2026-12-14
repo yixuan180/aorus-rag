@@ -51,10 +51,14 @@ def _rss_mib() -> float:
         import psutil
         return psutil.Process().memory_info().rss / 2**20
     except ImportError:
+        pass
+    try:  # Linux 沒有 psutil 時的備援
         with open(f"/proc/{os.getpid()}/status") as fh:
             for line in fh:
                 if line.startswith("VmRSS"):
                     return int(line.split()[1]) / 1024
+    except OSError:
+        pass
     return float("nan")
 
 
@@ -182,7 +186,7 @@ def main(argv=None) -> int:
     name = f"benchmark_{a.backend}.json"
     (out / name).write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False, indent=1))
-    print(f"\nwrote results/{name}; render with: uv run python scripts/render_benchmark.py")
+    print(f"\nwrote {out / name}; render with: uv run python scripts/render_benchmark.py")
     return 0
 
 

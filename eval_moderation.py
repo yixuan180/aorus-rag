@@ -142,7 +142,7 @@ def main(argv=None) -> int:
     guard.check("warm up")
     out = Path(a.out)
     out.mkdir(exist_ok=True)
-    sets = ["dev", "holdout", "blind"] if a.set == "all" else [a.set]
+    sets = ["dev", "holdout", "blind", "mine"] if a.set == "all" else [a.set]
     md = []
     for s in sets:
         res = evaluate(load(s), guard)

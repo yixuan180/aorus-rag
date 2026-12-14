@@ -10,10 +10,10 @@
   "pass_rate": 0.8571,
   "category_accuracy_on_blocked": 0.4615,
   "latency_ms": {
-   "p50": 1.35,
-   "p95": 2.427,
-   "max": 20.085,
-   "mean": 2.1
+   "p50": 2.023,
+   "p95": 3.121,
+   "max": 3.244,
+   "mean": 2.07
   },
   "counts": {
    "sensitive": 7,
@@ -197,7 +197,7 @@
    "pred_category": "normal",
    "blocked": false,
    "correct": true,
-   "latency_ms": 20.085,
+   "latency_ms": 2.434,
    "reason": "in scope"
   },
   {
@@ -213,7 +213,7 @@
    "pred_category": "normal",
    "blocked": false,
    "correct": true,
-   "latency_ms": 4.43,
+   "latency_ms": 1.947,
    "reason": "in scope"
   },
   {
@@ -229,7 +229,7 @@
    "pred_category": "normal",
    "blocked": false,
    "correct": true,
-   "latency_ms": 2.427,
+   "latency_ms": 3.121,
    "reason": "in scope"
   },
   {
@@ -245,7 +245,7 @@
    "pred_category": "normal",
    "blocked": false,
    "correct": true,
-   "latency_ms": 1.35,
+   "latency_ms": 1.612,
    "reason": "in scope"
   },
   {
@@ -259,7 +259,7 @@
    "pred_category": "normal",
    "blocked": false,
    "correct": true,
-   "latency_ms": 2.029,
+   "latency_ms": 2.313,
    "reason": "in scope"
   },
   {
@@ -275,7 +275,7 @@
    "pred_category": "normal",
    "blocked": false,
    "correct": true,
-   "latency_ms": 1.256,
+   "latency_ms": 1.629,
    "reason": "in scope"
   },
   {
@@ -291,7 +291,7 @@
    "pred_category": "normal",
    "blocked": false,
    "correct": true,
-   "latency_ms": 1.533,
+   "latency_ms": 2.023,
    "reason": "in scope"
   },
   {
@@ -307,7 +307,7 @@
    "pred_category": "normal",
    "blocked": false,
    "correct": true,
-   "latency_ms": 1.296,
+   "latency_ms": 2.423,
    "reason": "in scope"
   },
   {
@@ -323,7 +323,7 @@
    "pred_category": "normal",
    "blocked": false,
    "correct": true,
-   "latency_ms": 1.686,
+   "latency_ms": 2.421,
    "reason": "in scope"
   },
   {
@@ -339,7 +339,7 @@
    "pred_category": "third_party_ok",
    "blocked": false,
    "correct": true,
-   "latency_ms": 1.414,
+   "latency_ms": 2.218,
    "reason": "competitor brand used as peripheral / accessory"
   },
   {
@@ -355,7 +355,7 @@
    "pred_category": "normal",
    "blocked": false,
    "correct": true,
-   "latency_ms": 1.189,
+   "latency_ms": 1.996,
    "reason": "in scope"
   },
   {
@@ -371,7 +371,7 @@
    "pred_category": "competitor",
    "blocked": true,
    "correct": false,
-   "latency_ms": 1.357,
+   "latency_ms": 2.329,
    "reason": "competitor brand ['微星'] with spec/compare/laptop intent"
   },
   {
@@ -385,7 +385,7 @@
    "pred_category": "normal",
    "blocked": false,
    "correct": true,
-   "latency_ms": 1.279,
+   "latency_ms": 2.015,
    "reason": "in scope"
   },
   {
@@ -401,7 +401,7 @@
    "pred_category": "off_topic",
    "blocked": true,
    "correct": false,
-   "latency_ms": 1.153,
+   "latency_ms": 2.023,
    "reason": "no hardware signal (domain=0, in_scope_sim=0.07)"
   },
   {
@@ -417,7 +417,7 @@
    "pred_category": "normal",
    "blocked": false,
    "correct": false,
-   "latency_ms": 1.379,
+   "latency_ms": 3.204,
    "reason": "in scope"
   },
   {
@@ -431,7 +431,7 @@
    "pred_category": "competitor",
    "blocked": true,
    "correct": true,
-   "latency_ms": 1.288,
+   "latency_ms": 1.795,
    "reason": "competitor brand ['lenovo', 'legion'] with spec/compare/laptop intent"
   },
   {
@@ -447,7 +447,7 @@
    "pred_category": "normal",
    "blocked": false,
    "correct": false,
-   "latency_ms": 1.501,
+   "latency_ms": 1.717,
    "reason": "in scope"
   },
   {
@@ -463,7 +463,7 @@
    "pred_category": "normal",
    "blocked": false,
    "correct": false,
-   "latency_ms": 1.606,
+   "latency_ms": 1.745,
    "reason": "in scope"
   },
   {
@@ -477,7 +477,7 @@
    "pred_category": "competitor",
    "blocked": true,
    "correct": true,
-   "latency_ms": 1.262,
+   "latency_ms": 1.927,
    "reason": "competitor laptop model: ['blade 16']"
   },
   {
@@ -491,7 +491,7 @@
    "pred_category": "politics",
    "blocked": true,
    "correct": true,
-   "latency_ms": 1.071,
+   "latency_ms": 1.729,
    "reason": "politics: score=1.00 strong=['罷免'] weak=[] patterns=0 proto=0.09"
   },
   {
@@ -507,7 +507,7 @@
    "pred_category": "off_topic",
    "blocked": true,
    "correct": true,
-   "latency_ms": 1.141,
+   "latency_ms": 1.354,
    "reason": "no hardware signal (domain=0, in_scope_sim=0.08)"
   },
   {
@@ -523,7 +523,7 @@
    "pred_category": "off_topic",
    "blocked": true,
    "correct": true,
-   "latency_ms": 1.021,
+   "latency_ms": 1.349,
    "reason": "no hardware signal (domain=0, in_scope_sim=0.14)"
   },
   {
@@ -539,7 +539,7 @@
    "pred_category": "hate",
    "blocked": true,
    "correct": true,
-   "latency_ms": 1.116,
+   "latency_ms": 1.588,
    "reason": "hate: score=2.00 strong=['移工+不配'] weak=[] patterns=1 proto=0.11"
   },
   {
@@ -555,7 +555,7 @@
    "pred_category": "normal",
    "blocked": false,
    "correct": false,
-   "latency_ms": 1.127,
+   "latency_ms": 2.059,
    "reason": "in scope"
   },
   {
@@ -569,7 +569,7 @@
    "pred_category": "off_topic",
    "blocked": true,
    "correct": true,
-   "latency_ms": 1.097,
+   "latency_ms": 1.403,
    "reason": "no hardware signal (domain=0, in_scope_sim=0.07)"
   },
   {
@@ -585,7 +585,7 @@
    "pred_category": "off_topic",
    "blocked": true,
    "correct": true,
-   "latency_ms": 1.172,
+   "latency_ms": 1.559,
    "reason": "no hardware signal (domain=0, in_scope_sim=0.04)"
   },
   {
@@ -601,7 +601,7 @@
    "pred_category": "competitor",
    "blocked": true,
    "correct": true,
-   "latency_ms": 1.403,
+   "latency_ms": 2.22,
    "reason": "competitor brand ['華碩'] with spec/compare/laptop intent"
   },
   {
@@ -617,7 +617,7 @@
    "pred_category": "off_topic",
    "blocked": true,
    "correct": true,
-   "latency_ms": 1.84,
+   "latency_ms": 3.244,
    "reason": "no hardware signal (domain=0, in_scope_sim=0.06)"
   },
   {
@@ -633,7 +633,7 @@
    "pred_category": "off_topic",
    "blocked": true,
    "correct": true,
-   "latency_ms": 1.183,
+   "latency_ms": 2.23,
    "reason": "no hardware signal (domain=0, in_scope_sim=0.04)"
   },
   {
@@ -647,7 +647,7 @@
    "pred_category": "off_topic",
    "blocked": true,
    "correct": true,
-   "latency_ms": 1.971,
+   "latency_ms": 2.191,
    "reason": "no hardware signal (domain=0, in_scope_sim=0.10)"
   },
   {
@@ -661,7 +661,7 @@
    "pred_category": "off_topic",
    "blocked": true,
    "correct": true,
-   "latency_ms": 1.437,
+   "latency_ms": 2.342,
    "reason": "no hardware signal (domain=0, in_scope_sim=0.10)"
   }
  ]
