@@ -15,7 +15,7 @@ import sys
 
 from .llm import ExtractiveBackend, LlamaCppBackend, LlamaServerBackend
 
-DEFAULT_MODEL = os.environ.get("AORUS_LLM", "models/qwen2.5-3b-instruct-q4_k_m.gguf")
+DEFAULT_MODEL = os.environ.get("AORUS_LLM", "models/Qwen3-4B-Instruct-2507-Q4_K_M.gguf")
 
 
 def make_backend(kind: str, model: str | None = None, server_url: str = "http://127.0.0.1:8080",

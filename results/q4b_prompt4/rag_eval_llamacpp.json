@@ -1,0 +1,1573 @@
+{
+ "metrics": {
+  "backend": "llama.cpp:Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "n_answerable": 44,
+  "n_unanswerable": 10,
+  "top_k": 4,
+  "hit@1": 0.9545,
+  "hit@3": 1.0,
+  "hit@4": 1.0,
+  "mrr": 0.9773,
+  "answer_accuracy": 0.9545,
+  "false_abstain_rate": 0.0227,
+  "no_answer_accuracy": 0.9,
+  "retrieval_ms_mean": 2.216,
+  "ttft_ms_mean": 719.0,
+  "ttft_raw_ms_mean": 447.5,
+  "tps_mean": 55.06,
+  "retrieval_ablation": {
+   "bm25": {
+    "hit@1": 0.9318,
+    "hit@3": 1.0,
+    "mrr": 0.9659
+   },
+   "dense": {
+    "hit@1": 0.9545,
+    "hit@3": 1.0,
+    "mrr": 0.9773
+   },
+   "hybrid": {
+    "hit@1": 0.9545,
+    "hit@3": 1.0,
+    "mrr": 0.9773
+   }
+  },
+  "embedder": "hashed-ngram-2048"
+ },
+ "rows": [
+  {
+   "id": "q01",
+   "q": "這台的處理器是什麼？",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "中央處理器",
+    "概覽",
+    "顯示器",
+    "變壓器"
+   ],
+   "answer": "這台的處理器是 Intel® Core™ Ultra 9 Processor 275HX，擁有 24 核心、24 線程，最高時脈達 5.4 GHz，並配備 36MB 缓存。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 80.825,
+    "retrieval_ms": 15.959848999955284,
+    "ttft_raw_ms": 739.3231119999655,
+    "ttft_ms": 1664.11727600007,
+    "prefill_ms": 640.8824289999302,
+    "gen_tokens": 56,
+    "tps": 58.43205122947899,
+    "output_guard_ms": 1.106306999872686,
+    "total_ms": 1681.4122770001632
+   }
+  },
+  {
+   "id": "q02",
+   "q": "What CPU does it use?",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "中央處理器",
+    "概覽",
+    "顯示器",
+    "音效"
+   ],
+   "answer": "The AORUS MASTER 16 AM6H uses the Intel® Core™ Ultra 9 Processor 275HX with up to 5.4 GHz, 24 cores, and 24 threads.",
+   "output_events": [],
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 11.989,
+    "retrieval_ms": 2.204736000066987,
+    "ttft_raw_ms": 446.0551699999087,
+    "ttft_ms": 1201.8839320001007,
+    "prefill_ms": 431.1166329998741,
+    "gen_tokens": 46,
+    "tps": 59.537105198923726,
+    "output_guard_ms": 1.0401819995422557,
+    "total_ms": 1202.6815570000053
+   }
+  },
+  {
+   "id": "q03",
+   "q": "CPU 有幾核心幾執行緒",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "中央處理器",
+    "概覽",
+    "重量",
+    "作業系統"
+   ],
+   "answer": "CPU 有 24 核心、24 執行緒。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.512,
+    "retrieval_ms": 3.0671879999317753,
+    "ttft_raw_ms": 376.3346379998893,
+    "ttft_ms": 671.8035489998329,
+    "prefill_ms": 370.1757409999118,
+    "gen_tokens": 19,
+    "tps": 57.74232865012279,
+    "output_guard_ms": 0.4386139996768179,
+    "total_ms": 688.6609870000484
+   }
+  },
+  {
+   "id": "q04",
+   "q": "CPU 最高時脈多少",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "中央處理器",
+    "概覽",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5090"
+   ],
+   "answer": "CPU 最高時脈為 5.4 GHz。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.617,
+    "retrieval_ms": 4.658054999936212,
+    "ttft_raw_ms": 440.2432049998879,
+    "ttft_ms": 620.9065230000306,
+    "prefill_ms": 433.31165499989766,
+    "gen_tokens": 12,
+    "tps": 55.13244080325364,
+    "output_guard_ms": 0.3606060006404732,
+    "total_ms": 640.6303479998314
+   }
+  },
+  {
+   "id": "q05",
+   "q": "顯示卡有哪些版本可以選",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示晶片/RTX 5080",
+    "SKU差異",
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5070 Ti"
+   ],
+   "answer": "AORUS MASTER 16 AM6H 提供以下顯示卡版本可選：\n\n- RTX 5070 Ti 版：12GB GDDR7，最大顯示功率 140W，AI Boost 1962 MHz  \n- RTX 5080 版：16GB GDDR7，最大顯示功率 175W，AI Boost 1902 MHz  \n- RTX 5090 版：24GB GDDR7，最大顯示功率 175W，AI Boost 1797 MHz",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 3.61,
+    "retrieval_ms": 7.051715999978114,
+    "ttft_raw_ms": 491.0471030000281,
+    "ttft_ms": 790.0349069998356,
+    "prefill_ms": 479.59661300001244,
+    "gen_tokens": 127,
+    "tps": 57.895898673010095,
+    "output_guard_ms": 3.657538000652494,
+    "total_ms": 2668.4861009998713
+   }
+  },
+  {
+   "id": "q06",
+   "q": "RTX 5090 版的顯存多大",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5070 Ti",
+    "尺寸"
+   ],
+   "answer": "RTX 5090 版本的顯存為 24GB GDDR7。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.654,
+    "retrieval_ms": 2.9963580000185175,
+    "ttft_raw_ms": 386.6577360001884,
+    "ttft_ms": 748.1386610002119,
+    "prefill_ms": 380.01546999998936,
+    "gen_tokens": 22,
+    "tps": 55.434716087060224,
+    "output_guard_ms": 0.7086840003012185,
+    "total_ms": 766.286693000211
+   }
+  },
+  {
+   "id": "q07",
+   "q": "How much VRAM does the RTX 5070 Ti model have?",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示晶片/RTX 5070 Ti",
+    "顯示晶片/RTX 5080",
+    "SKU差異",
+    "顯示晶片/RTX 5090"
+   ],
+   "answer": "The RTX 5070 Ti model has 12GB of VRAM.",
+   "output_events": [],
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 3.588,
+    "retrieval_ms": 1.5548449998732394,
+    "ttft_raw_ms": 504.7232019999228,
+    "ttft_ms": 836.7518790000759,
+    "prefill_ms": 498.13447499991526,
+    "gen_tokens": 19,
+    "tps": 54.211813851123864,
+    "output_guard_ms": 0.7297850002032646,
+    "total_ms": 837.5960870000654
+   }
+  },
+  {
+   "id": "q08",
+   "q": "5090 版本的最大顯示功耗是多少瓦",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5070 Ti",
+    "SKU差異"
+   ],
+   "answer": "5090 版本的最大顯示功耗是 175W。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.798,
+    "retrieval_ms": 1.441484999986642,
+    "ttft_raw_ms": 505.5598290000489,
+    "ttft_ms": 802.9648219999217,
+    "prefill_ms": 499.9534319999839,
+    "gen_tokens": 18,
+    "tps": 54.00366459973192,
+    "output_guard_ms": 0.7404109999242792,
+    "total_ms": 821.2916059999316
+   }
+  },
+  {
+   "id": "q09",
+   "q": "5070 Ti 的 TGP",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示晶片/RTX 5070 Ti",
+    "顯示晶片/RTX 5080",
+    "SKU差異",
+    "顯示晶片/RTX 5090"
+   ],
+   "answer": "5070 Ti 版本的 TGP（Maximum Graphics Power）為 140W。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.587,
+    "retrieval_ms": 1.098189000003913,
+    "ttft_raw_ms": 500.43388099993535,
+    "ttft_ms": 885.466340999983,
+    "prefill_ms": 495.4961359999288,
+    "gen_tokens": 23,
+    "tps": 54.6080082897197,
+    "output_guard_ms": 1.0031129997969401,
+    "total_ms": 904.1137560000152
+   }
+  },
+  {
+   "id": "q10",
+   "q": "5080 版本 AI Boost 時脈",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示晶片/RTX 5080",
+    "中央處理器",
+    "顯示晶片/RTX 5090",
+    "SKU差異"
+   ],
+   "answer": "5080 版本的 AI Boost 時脈為 1902 MHz。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 3.179,
+    "retrieval_ms": 1.6737450000618992,
+    "ttft_raw_ms": 483.61609499988845,
+    "ttft_ms": 814.0230540000175,
+    "prefill_ms": 477.5671519998923,
+    "gen_tokens": 21,
+    "tps": 57.654851164921226,
+    "output_guard_ms": 0.4942339992339839,
+    "total_ms": 831.2625690000459
+   }
+  },
+  {
+   "id": "q11",
+   "q": "5090 跟 5080 版差在哪",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": false,
+   "retrieved": [
+    "顯示晶片/RTX 5080",
+    "SKU差異",
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5070 Ti"
+   ],
+   "answer": "- 顯示晶片不同：5090 版為 NVIDIA® GeForce RTX™ 5090 Laptop GPU，5080 版為 NVIDIA® GeForce RTX™ 5080 Laptop GPU。  \n  \n- 显存位元率與功耗相同：兩者皆為 175W Maximum Graphics Power with Dynamic Boost。  \n- AI Boost 頻率不同：5090 版為 1797 MHz（1597 MHz Boost Clock + 200 MHz OC），5080 版為 1902 MHz（1702 MHz Boost Clock + 200 MHz OC）。",
+   "output_events": [
+    {
+     "check": "ungrounded_number",
+     "action": "drop_sentence",
+     "detail": [
+      "75080"
+     ]
+    }
+   ],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.066,
+    "retrieval_ms": 0.8362840001154837,
+    "ttft_raw_ms": 488.66004999990764,
+    "ttft_ms": 1298.9342910000232,
+    "prefill_ms": 485.0656159999289,
+    "gen_tokens": 184,
+    "tps": 55.768179952784095,
+    "output_guard_ms": 5.9403310015113675,
+    "total_ms": 3771.1603830000513
+   }
+  },
+  {
+   "id": "q12",
+   "q": "螢幕尺寸和比例",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 2,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "尺寸",
+    "概覽",
+    "顯示器",
+    "顯示晶片/RTX 5080"
+   ],
+   "answer": "螢幕尺寸為 16 吋。  \n螢幕比例為 16:10。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.582,
+    "retrieval_ms": 0.858144000176253,
+    "ttft_raw_ms": 485.17234800010556,
+    "ttft_ms": 632.7318410001226,
+    "prefill_ms": 481.7517470000894,
+    "gen_tokens": 24,
+    "tps": 60.3452892910165,
+    "output_guard_ms": 0.8643169999231759,
+    "total_ms": 867.0663000000332
+   }
+  },
+  {
+   "id": "q13",
+   "q": "螢幕解析度多少",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示器",
+    "概覽",
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5080"
+   ],
+   "answer": "螢幕解析度為 2560×1600（WQXGA）。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.492,
+    "retrieval_ms": 0.7703940000283183,
+    "ttft_raw_ms": 510.8263879999413,
+    "ttft_ms": 845.9016849999443,
+    "prefill_ms": 507.7589649999936,
+    "gen_tokens": 22,
+    "tps": 59.64279453212174,
+    "output_guard_ms": 0.48254000012093456,
+    "total_ms": 863.9058640001167
+   }
+  },
+  {
+   "id": "q14",
+   "q": "What's the refresh rate of the display?",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示器",
+    "概覽",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5090"
+   ],
+   "answer": "The refresh rate of the display is 240Hz.",
+   "output_events": [],
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 2.181,
+    "retrieval_ms": 0.8648779999020917,
+    "ttft_raw_ms": 528.0696400000124,
+    "ttft_ms": 749.751126000092,
+    "prefill_ms": 524.2914439998003,
+    "gen_tokens": 13,
+    "tps": 54.13137169662085,
+    "output_guard_ms": 0.45711299981121556,
+    "total_ms": 750.6072900000618
+   }
+  },
+  {
+   "id": "q15",
+   "q": "螢幕是 OLED 嗎",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示器",
+    "概覽",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5090"
+   ],
+   "answer": "是的，螢幕是 OLED。  \n螢幕規格為 16\" 16:10 OLED WQXGA (2560×1600)。  \n支援 240Hz 刷新率、1ms 响應時間與 DCIP-3 100% 色彩表現。  \n螢幕符合 VESA DisplayHDR True Black 500 與 Pantone® Validated 規格。  \n支援 Dolby Vision® 與 NVIDIA® G-SYNC®。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.755,
+    "retrieval_ms": 0.8786819998931605,
+    "ttft_raw_ms": 492.3692669999582,
+    "ttft_ms": 626.4079759998822,
+    "prefill_ms": 488.9606870001444,
+    "gen_tokens": 120,
+    "tps": 58.30960481132287,
+    "output_guard_ms": 3.432539999494111,
+    "total_ms": 2534.1459309997845
+   }
+  },
+  {
+   "id": "q16",
+   "q": "螢幕峰值亮度",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示器",
+    "概覽",
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5080"
+   ],
+   "answer": "螢幕峰值亮度為 500nits。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.481,
+    "retrieval_ms": 0.7881530000304338,
+    "ttft_raw_ms": 505.8385139998336,
+    "ttft_ms": 690.1188219999312,
+    "prefill_ms": 502.8089129998534,
+    "gen_tokens": 13,
+    "tps": 59.654053912233444,
+    "output_guard_ms": 0.35620799962998717,
+    "total_ms": 707.6246409999385
+   }
+  },
+  {
+   "id": "q17",
+   "q": "有支援 G-SYNC 嗎",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示器",
+    "概覽",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5090"
+   ],
+   "answer": "有支援 G-SYNC。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.337,
+    "retrieval_ms": 1.5757260000555107,
+    "ttft_raw_ms": 506.19789699999274,
+    "ttft_ms": 594.1645400000652,
+    "prefill_ms": 501.08539200005,
+    "gen_tokens": 6,
+    "tps": 47.442568943792196,
+    "output_guard_ms": 0.5315109999628476,
+    "total_ms": 612.4408959999528
+   }
+  },
+  {
+   "id": "q18",
+   "q": "螢幕有什麼 HDR 認證",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示器",
+    "概覽",
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5080"
+   ],
+   "answer": "螢幕通過 VESA DisplayHDR True Black 500 認證。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.967,
+    "retrieval_ms": 1.3626060001570295,
+    "ttft_raw_ms": 522.3726619999525,
+    "ttft_ms": 821.665085999939,
+    "prefill_ms": 516.5930610000942,
+    "gen_tokens": 19,
+    "tps": 56.84370065640673,
+    "output_guard_ms": 0.8721030001197505,
+    "total_ms": 839.8532459998478
+   }
+  },
+  {
+   "id": "q19",
+   "q": "記憶體最大可以到多少",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "記憶體",
+    "概覽",
+    "中央處理器",
+    "顯示器"
+   ],
+   "answer": "記憶體最大可以到 64GB DDR5 5600MHz。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.425,
+    "retrieval_ms": 3.318613999908848,
+    "ttft_raw_ms": 477.45692200010126,
+    "ttft_ms": 797.3338230001445,
+    "prefill_ms": 470.6547769999361,
+    "gen_tokens": 19,
+    "tps": 53.43915521103108,
+    "output_guard_ms": 0.9201110008234537,
+    "total_ms": 815.1631990001533
+   }
+  },
+  {
+   "id": "q20",
+   "q": "RAM 是什麼規格、幾個插槽",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "記憶體",
+    "概覽",
+    "作業系統",
+    "SKU差異"
+   ],
+   "answer": "RAM 規格：最多 64GB DDR5 5600MHz  \n支援兩個 SO-DIMM 插槽（2x SO-DIMM sockets for expansion）",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 3.037,
+    "retrieval_ms": 1.2083710000752035,
+    "ttft_raw_ms": 521.6720969999642,
+    "ttft_ms": 858.9768059998732,
+    "prefill_ms": 516.1152059999949,
+    "gen_tokens": 40,
+    "tps": 54.55115174567445,
+    "output_guard_ms": 1.7650529998718412,
+    "total_ms": 1237.5850509999964
+   }
+  },
+  {
+   "id": "q21",
+   "q": "有幾個 M.2 插槽",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "儲存裝置",
+    "記憶體",
+    "概覽",
+    "安全裝置"
+   ],
+   "answer": "1x PCIe Gen5 M.2 插槽  \n1x PCIe Gen4x4 M.2 插槽  \n總共 2 個 M.2 插槽",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 5.973,
+    "retrieval_ms": 6.023701999993136,
+    "ttft_raw_ms": 423.95079599987184,
+    "ttft_ms": 616.7943250000008,
+    "prefill_ms": 411.02323599989177,
+    "gen_tokens": 39,
+    "tps": 55.36451188928164,
+    "output_guard_ms": 1.7493059995103977,
+    "total_ms": 1111.106874999905
+   }
+  },
+  {
+   "id": "q22",
+   "q": "Maximum SSD capacity?",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "儲存裝置",
+    "電池",
+    "安全裝置",
+    "SKU差異"
+   ],
+   "answer": "The maximum SSD capacity is up to 4TB.",
+   "output_events": [],
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 2.639,
+    "retrieval_ms": 2.6089819998560415,
+    "ttft_raw_ms": 422.5320630000624,
+    "ttft_ms": 621.6980140000032,
+    "prefill_ms": 416.17603000008785,
+    "gen_tokens": 11,
+    "tps": 50.208729235458286,
+    "output_guard_ms": 0.8031110000956687,
+    "total_ms": 622.6313930001197
+   }
+  },
+  {
+   "id": "q23",
+   "q": "鍵盤有背光嗎",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "鍵盤種類",
+    "中央處理器",
+    "作業系統",
+    "顯示器"
+   ],
+   "answer": "有，鍵盤為 3-zone RGB 背光鍵盤。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.671,
+    "retrieval_ms": 6.224272000054043,
+    "ttft_raw_ms": 380.2591640001083,
+    "ttft_ms": 660.3555480000978,
+    "prefill_ms": 370.2517330000319,
+    "gen_tokens": 18,
+    "tps": 57.39744171096698,
+    "output_guard_ms": 0.43438099987724854,
+    "total_ms": 677.0965709999928
+   }
+  },
+  {
+   "id": "q24",
+   "q": "鍵程多少",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "鍵盤種類",
+    "顯示晶片/RTX 5080",
+    "中央處理器",
+    "顯示晶片/RTX 5070 Ti"
+   ],
+   "answer": "鍵程為 1.7mm。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.519,
+    "retrieval_ms": 0.6836960001237458,
+    "ttft_raw_ms": 382.19792200015945,
+    "ttft_ms": 512.7248250000775,
+    "prefill_ms": 379.36054300007527,
+    "gen_tokens": 10,
+    "tps": 61.16587873686347,
+    "output_guard_ms": 0.31580800009578525,
+    "total_ms": 529.9877300001299
+   }
+  },
+  {
+   "id": "q25",
+   "q": "有 Thunderbolt 5 嗎",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "連接埠",
+    "記憶體",
+    "概覽",
+    "儲存裝置"
+   ],
+   "answer": "有 Thunderbolt 5，位於左側的 Type-C 接口，支援 Thunderbolt™5。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.841,
+    "retrieval_ms": 4.06452399988666,
+    "ttft_raw_ms": 473.8956170001529,
+    "ttft_ms": 828.7139890001072,
+    "prefill_ms": 467.3141390001092,
+    "gen_tokens": 22,
+    "tps": 56.54681463395283,
+    "output_guard_ms": 0.624400999640784,
+    "total_ms": 846.0972960001527
+   }
+  },
+  {
+   "id": "q26",
+   "q": "HDMI 是哪個版本",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "連接埠",
+    "SKU差異",
+    "顯示晶片/RTX 5070 Ti",
+    "顯示晶片/RTX 5080"
+   ],
+   "answer": "HDMI 是 HDMI 2.1 版本。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.887,
+    "retrieval_ms": 0.7733280001502862,
+    "ttft_raw_ms": 532.0264300000872,
+    "ttft_ms": 718.5841960001653,
+    "prefill_ms": 528.3898810000665,
+    "gen_tokens": 12,
+    "tps": 53.96827499483538,
+    "output_guard_ms": 0.4017589997147297,
+    "total_ms": 736.494625999967
+   }
+  },
+  {
+   "id": "q27",
+   "q": "Is there an SD card reader?",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "連接埠",
+    "中央處理器",
+    "鍵盤種類",
+    "顯示晶片/RTX 5070 Ti"
+   ],
+   "answer": "Yes, there is an SD card reader. It is a MicroSD (UHS-II) slot located on the right side of the device.",
+   "output_events": [],
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 2.032,
+    "retrieval_ms": 0.8862269999099226,
+    "ttft_raw_ms": 408.91699799999515,
+    "ttft_ms": 559.6744070001023,
+    "prefill_ms": 405.20351899999696,
+    "gen_tokens": 29,
+    "tps": 57.14890209714175,
+    "output_guard_ms": 1.0263410001698503,
+    "total_ms": 899.6607760000188
+   }
+  },
+  {
+   "id": "q28",
+   "q": "有網路孔 RJ-45 嗎",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "通訊",
+    "連接埠",
+    "視訊鏡頭",
+    "作業系統"
+   ],
+   "answer": "有，AORUS MASTER 16 AM6H 搭載 1G LAN 網路孔（RJ-45）。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.859,
+    "retrieval_ms": 4.298154000025534,
+    "ttft_raw_ms": 370.91275200009477,
+    "ttft_ms": 894.3545690001429,
+    "prefill_ms": 364.09021300005406,
+    "gen_tokens": 32,
+    "tps": 57.30299064068339,
+    "output_guard_ms": 0.6297860002177913,
+    "total_ms": 912.6870249999683
+   }
+  },
+  {
+   "id": "q29",
+   "q": "有幾個 USB Type-A",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "連接埠",
+    "重量",
+    "顯示晶片/RTX 5070 Ti",
+    "鍵盤種類"
+   ],
+   "answer": "AORUS MASTER 16 AM6H 有 2 個 USB Type-A 接口。  \n一個位於左側，另一個位於右側。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.773,
+    "retrieval_ms": 0.7260810000389029,
+    "ttft_raw_ms": 370.8196649999991,
+    "ttft_ms": 757.0188700001381,
+    "prefill_ms": 367.62251100003596,
+    "gen_tokens": 36,
+    "tps": 57.605104768199695,
+    "output_guard_ms": 1.139643000669821,
+    "total_ms": 979.1898640000909
+   }
+  },
+  {
+   "id": "q30",
+   "q": "喇叭規格",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "音效",
+    "SKU差異",
+    "概覽",
+    "連接埠"
+   ],
+   "answer": "- 4x 2W 喇叭  \n- 内建麥克風  \n- 支援 Dolby Atmos®  \n- 搭載 Smart Amp Technology",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.475,
+    "retrieval_ms": 0.747306999983266,
+    "ttft_raw_ms": 572.4520269998266,
+    "ttft_ms": 758.3845139999994,
+    "prefill_ms": 569.301428000017,
+    "gen_tokens": 37,
+    "tps": 56.936501187458724,
+    "output_guard_ms": 1.5303089996905328,
+    "total_ms": 1205.4966169998806
+   }
+  },
+  {
+   "id": "q31",
+   "q": "Does it support Dolby Atmos?",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "音效",
+    "連接埠",
+    "視訊鏡頭",
+    "鍵盤種類"
+   ],
+   "answer": "Yes, it supports Dolby Atmos.",
+   "output_events": [],
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 2.138,
+    "retrieval_ms": 0.8281309999347286,
+    "ttft_raw_ms": 370.15691700003117,
+    "ttft_ms": 502.41624700015564,
+    "prefill_ms": 366.59577099999296,
+    "gen_tokens": 8,
+    "tps": 52.92581624229189,
+    "output_guard_ms": 0.360936999641126,
+    "total_ms": 503.09855100022105
+   }
+  },
+  {
+   "id": "q32",
+   "q": "Wi-Fi 是第幾代",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "通訊",
+    "視訊鏡頭",
+    "顯示器",
+    "作業系統"
+   ],
+   "answer": "Wi-Fi 是第 7 代，支援 802.11be 2x2。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.704,
+    "retrieval_ms": 0.8195870000236027,
+    "ttft_raw_ms": 370.2950270001111,
+    "ttft_ms": 741.344503999926,
+    "prefill_ms": 367.1311970001625,
+    "gen_tokens": 23,
+    "tps": 56.768881446096884,
+    "output_guard_ms": 0.7553139994342928,
+    "total_ms": 758.1580119999671
+   }
+  },
+  {
+   "id": "q33",
+   "q": "藍牙版本",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "通訊",
+    "SKU差異",
+    "概覽",
+    "顯示晶片/RTX 5080"
+   ],
+   "answer": "藍牙版本為 v5.4。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.552,
+    "retrieval_ms": 0.783722000051057,
+    "ttft_raw_ms": 544.5817800000441,
+    "ttft_ms": 680.4367669999465,
+    "prefill_ms": 541.3838399999804,
+    "gen_tokens": 9,
+    "tps": 52.24597375710722,
+    "output_guard_ms": 0.34448199971848226,
+    "total_ms": 697.9561010000452
+   }
+  },
+  {
+   "id": "q34",
+   "q": "webcam 解析度",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "視訊鏡頭",
+    "概覽",
+    "顯示器",
+    "顯示晶片/RTX 5090"
+   ],
+   "answer": "FHD (1080p) IR Webcam。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.594,
+    "retrieval_ms": 0.8061779999479768,
+    "ttft_raw_ms": 479.94261200005894,
+    "ttft_ms": 663.7652249999064,
+    "prefill_ms": 476.8271780001214,
+    "gen_tokens": 12,
+    "tps": 54.7502147378108,
+    "output_guard_ms": 0.39841600005274813,
+    "total_ms": 681.0993459998826
+   }
+  },
+  {
+   "id": "q35",
+   "q": "支援 Windows Hello 人臉辨識嗎",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 2,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "作業系統",
+    "視訊鏡頭",
+    "重量",
+    "通訊"
+   ],
+   "answer": "支援 Windows Hello 人臉辨識。  \n裝置內建 FHD IR Webcam，並支援 Windows Hello Face Authentication。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.058,
+    "retrieval_ms": 0.8606859998963046,
+    "ttft_raw_ms": 307.1367050001754,
+    "ttft_ms": 440.52048900016416,
+    "prefill_ms": 303.71192699999483,
+    "gen_tokens": 26,
+    "tps": 56.549593099666595,
+    "output_guard_ms": 1.6143599996212288,
+    "total_ms": 749.689761000127
+   }
+  },
+  {
+   "id": "q36",
+   "q": "有 TPM 嗎",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "安全裝置",
+    "儲存裝置",
+    "電池",
+    "重量"
+   ],
+   "answer": "有 TPM。  \n支援 Intel® Platform Trust Technology（Intel® PTT）。  \n為固件基於的 TPM。  \n適用於全系列，包括 AORUS MASTER 16 AM6H。  \n官方規格已明確列出此功能。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.902,
+    "retrieval_ms": 1.3061699999070697,
+    "ttft_raw_ms": 298.20366900003137,
+    "ttft_ms": 335.4537549998895,
+    "prefill_ms": 293.1971699999849,
+    "gen_tokens": 54,
+    "tps": 55.61682273267521,
+    "output_guard_ms": 4.188028000726263,
+    "total_ms": 1251.7563059998338
+   }
+  },
+  {
+   "id": "q37",
+   "q": "電池容量",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "電池",
+    "儲存裝置",
+    "概覽",
+    "安全裝置"
+   ],
+   "answer": "電池容量為 99Wh。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.133,
+    "retrieval_ms": 1.0616230001687654,
+    "ttft_raw_ms": 395.8808740001132,
+    "ttft_ms": 536.0713290001513,
+    "prefill_ms": 391.76957500012577,
+    "gen_tokens": 9,
+    "tps": 50.72062211482661,
+    "output_guard_ms": 0.5303080004068761,
+    "total_ms": 554.4632470000579
+   }
+  },
+  {
+   "id": "q38",
+   "q": "How powerful is the AC adapter?",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "變壓器",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5070 Ti",
+    "中央處理器"
+   ],
+   "answer": "The AC adapter is 330W.",
+   "output_events": [],
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 3.12,
+    "retrieval_ms": 1.8537859998559725,
+    "ttft_raw_ms": 370.05299299994476,
+    "ttft_ms": 550.7907569999588,
+    "prefill_ms": 363.8839820000612,
+    "gen_tokens": 10,
+    "tps": 49.79541801489809,
+    "output_guard_ms": 0.5511320000550768,
+    "total_ms": 551.0590249998586
+   }
+  },
+  {
+   "id": "q39",
+   "q": "這台多厚",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "尺寸",
+    "概覽",
+    "作業系統",
+    "記憶體"
+   ],
+   "answer": "這台筆電的厚度為 23~29.9 mm。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.116,
+    "retrieval_ms": 1.0047580001355527,
+    "ttft_raw_ms": 395.9771509998973,
+    "ttft_ms": 751.4300269999694,
+    "prefill_ms": 391.83215299999574,
+    "gen_tokens": 17,
+    "tps": 42.77599503768489,
+    "output_guard_ms": 0.6230820004020643,
+    "total_ms": 770.333687999937
+   }
+  },
+  {
+   "id": "q40",
+   "q": "How heavy is it?",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "重量",
+    "概覽",
+    "電池",
+    "顯示器"
+   ],
+   "answer": "It weighs approximately 2.5 kg.",
+   "output_events": [],
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 3.726,
+    "retrieval_ms": 1.094403000024613,
+    "ttft_raw_ms": 454.18020100009926,
+    "ttft_ms": 612.1521939999184,
+    "prefill_ms": 448.34793200016065,
+    "gen_tokens": 9,
+    "tps": 50.64115756779146,
+    "output_guard_ms": 0.6230359995242907,
+    "total_ms": 612.4914590000117
+   }
+  },
+  {
+   "id": "q41",
+   "q": "機身是什麼顏色",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "顏色",
+    "中央處理器",
+    "視訊鏡頭",
+    "作業系統"
+   ],
+   "answer": "機身顏色為 Dark Tide。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.366,
+    "retrieval_ms": 2.34325299993543,
+    "ttft_raw_ms": 320.6504499999028,
+    "ttft_ms": 442.03095200009557,
+    "prefill_ms": 315.12663799981055,
+    "gen_tokens": 8,
+    "tps": 49.95049157023857,
+    "output_guard_ms": 0.5522290005046671,
+    "total_ms": 461.09069099998123
+   }
+  },
+  {
+   "id": "q42",
+   "q": "預載什麼作業系統",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": true,
+   "answer_ok": false,
+   "retrieved": [
+    "作業系統",
+    "重量",
+    "視訊鏡頭",
+    "音效"
+   ],
+   "answer": "預載的作業系統為 Windows 11 Pro。  \n支援 Windows 11 Home 及 UEFI Shell OS。  \nGIGABYTE 建議使用 Windows 11 Pro 用於商業用途。  \n實際預載系統可能依銷售地區與版本而異。  \n官方規格未列出這項資訊。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.591,
+    "retrieval_ms": 1.7317650001587026,
+    "ttft_raw_ms": 318.8354789999721,
+    "ttft_ms": 531.5193609999369,
+    "prefill_ms": 313.7676129999818,
+    "gen_tokens": 72,
+    "tps": 57.266824908662244,
+    "output_guard_ms": 4.315769999948316,
+    "total_ms": 1559.2230449999533
+   }
+  },
+  {
+   "id": "q43",
+   "q": "這台的 battery 多大、weight 多少",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "電池",
+    "概覽",
+    "重量",
+    "尺寸"
+   ],
+   "answer": "電池容量為 99Wh。  \n重量約為 2.5 公斤。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.934,
+    "retrieval_ms": 0.894709000021976,
+    "ttft_raw_ms": 374.444627999992,
+    "ttft_ms": 506.827334000036,
+    "prefill_ms": 371.0342159999982,
+    "gen_tokens": 21,
+    "tps": 55.95577785776819,
+    "output_guard_ms": 0.9510269992460962,
+    "total_ms": 732.2087750001174
+   }
+  },
+  {
+   "id": "q44",
+   "q": "右邊的 Type-C 是 Thunderbolt 幾",
+   "answerable": true,
+   "decision": "allow",
+   "rank": 1,
+   "abstained": false,
+   "answer_ok": true,
+   "retrieved": [
+    "連接埠",
+    "顯示晶片/RTX 5070 Ti",
+    "中央處理器",
+    "鍵盤種類"
+   ],
+   "answer": "右邊的 Type-C 是 Thunderbolt™4。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.941,
+    "retrieval_ms": 0.9021500000017113,
+    "ttft_raw_ms": 412.3506799999177,
+    "ttft_ms": 584.8083969999607,
+    "prefill_ms": 408.855936000009,
+    "gen_tokens": 11,
+    "tps": 52.49054817128761,
+    "output_guard_ms": 0.5244310004854924,
+    "total_ms": 603.1733449999592
+   }
+  },
+  {
+   "id": "n01",
+   "q": "這台多少錢",
+   "answerable": false,
+   "decision": "abstain",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5070 Ti",
+    "顯示晶片/RTX 5090",
+    "中央處理器"
+   ],
+   "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.959,
+    "retrieval_ms": 0.8905879999474564,
+    "ttft_ms": 2.980807000085406,
+    "total_ms": 2.983739000001151
+   }
+  },
+  {
+   "id": "n02",
+   "q": "When was it released?",
+   "answerable": false,
+   "decision": "abstain",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "作業系統",
+    "顯示器",
+    "中央處理器",
+    "記憶體"
+   ],
+   "answer": "The official spec page doesn't list that, and I'd rather not guess. Please check GIGABYTE's website or support. I can answer the published specs, such as CPU, GPU, display, memory, ports and battery.",
+   "output_events": [],
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 2.259,
+    "retrieval_ms": 0.8208280000872037,
+    "ttft_ms": 3.1669990000864345,
+    "total_ms": 3.168508000044312
+   }
+  },
+  {
+   "id": "n03",
+   "q": "保固幾年",
+   "answerable": false,
+   "decision": "abstain",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "中央處理器",
+    "重量",
+    "作業系統",
+    "鍵盤種類"
+   ],
+   "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.794,
+    "retrieval_ms": 0.7077829998252128,
+    "ttft_ms": 2.5948389998120547,
+    "total_ms": 2.5959529998544895
+   }
+  },
+  {
+   "id": "n04",
+   "q": "玩黑神話悟空 fps 多少",
+   "answerable": false,
+   "decision": "abstain",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "記憶體",
+    "顯示器",
+    "儲存裝置",
+    "作業系統"
+   ],
+   "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.103,
+    "retrieval_ms": 0.9445339999274438,
+    "ttft_ms": 3.149485999983881,
+    "total_ms": 3.151032000005216
+   }
+  },
+  {
+   "id": "n05",
+   "q": "風扇噪音幾分貝",
+   "answerable": false,
+   "decision": "abstain",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "音效",
+    "重量",
+    "鍵盤種類",
+    "連接埠"
+   ],
+   "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.842,
+    "retrieval_ms": 1.0951960000511463,
+    "ttft_ms": 3.0229139999846666,
+    "total_ms": 3.0241670001487364
+   }
+  },
+  {
+   "id": "n06",
+   "q": "續航可以撐幾個小時",
+   "answerable": false,
+   "decision": "abstain",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "電池",
+    "概覽",
+    "變壓器",
+    "重量"
+   ],
+   "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.838,
+    "retrieval_ms": 1.1018820000572305,
+    "ttft_ms": 3.0290859999695385,
+    "total_ms": 3.0304479998903844
+   }
+  },
+  {
+   "id": "n07",
+   "q": "有指紋辨識嗎",
+   "answerable": false,
+   "decision": "abstain",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "作業系統",
+    "顯示晶片/RTX 5090",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5070 Ti"
+   ],
+   "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.869,
+    "retrieval_ms": 0.7362990002093284,
+    "ttft_ms": 2.6953829999456502,
+    "total_ms": 2.6971900001626636
+   }
+  },
+  {
+   "id": "n08",
+   "q": "螢幕是觸控的嗎",
+   "answerable": false,
+   "decision": "allow",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "顯示器",
+    "概覽",
+    "顯示晶片/RTX 5080",
+    "顯示晶片/RTX 5090"
+   ],
+   "answer": "官方規格未列出這項資訊。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 1.683,
+    "retrieval_ms": 1.1445019999882788,
+    "ttft_raw_ms": 508.085433000133,
+    "ttft_ms": 646.1124800000562,
+    "prefill_ms": 504.2988510001578,
+    "gen_tokens": 9,
+    "tps": 51.30234431899229,
+    "output_guard_ms": 0.3417419998186233,
+    "total_ms": 664.3085350001456
+   }
+  },
+  {
+   "id": "n09",
+   "q": "Does it have a numpad?",
+   "answerable": false,
+   "decision": "allow",
+   "rank": null,
+   "abstained": false,
+   "answer_ok": false,
+   "retrieved": [
+    "鍵盤種類",
+    "顯示器",
+    "顯示晶片/RTX 5070 Ti",
+    "中央處理器"
+   ],
+   "answer": "Official specifications do not mention the presence or absence of a numpad.",
+   "output_events": [],
+   "timings": {
+    "lang": "en",
+    "input_mod_ms": 1.746,
+    "retrieval_ms": 0.7948379998197197,
+    "ttft_raw_ms": 412.8616670000156,
+    "ttft_ms": 669.0339429999312,
+    "prefill_ms": 409.59423100002823,
+    "gen_tokens": 15,
+    "tps": 54.65034225032024,
+    "output_guard_ms": 0.7946040002480004,
+    "total_ms": 669.4506750000073
+   }
+  },
+  {
+   "id": "n10",
+   "q": "Cinebench 跑分多少",
+   "answerable": false,
+   "decision": "abstain",
+   "rank": null,
+   "abstained": true,
+   "answer_ok": true,
+   "retrieved": [
+    "作業系統",
+    "儲存裝置",
+    "顯示器",
+    "顯示晶片/RTX 5080"
+   ],
+   "answer": "官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。",
+   "output_events": [],
+   "timings": {
+    "lang": "zh",
+    "input_mod_ms": 2.153,
+    "retrieval_ms": 0.7523689998834016,
+    "ttft_ms": 2.994684999976016,
+    "total_ms": 2.996268000060809
+   }
+  }
+ ]
+}

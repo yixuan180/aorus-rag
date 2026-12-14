@@ -10,7 +10,7 @@ from huggingface_hub import hf_hub_download
 
 MODELS = {
     # 1.93 GB, Q4_K_M: the default generator (fits 4 GB VRAM with KV cache + CUDA context)
-    "llm": ("bartowski/Qwen2.5-3B-Instruct-GGUF", "Qwen2.5-3B-Instruct-Q4_K_M.gguf"),
+    "llm": ("lmstudio-community/Qwen3-4B-Instruct-2507-GGUF", "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"),
     # 635 MB, Q8_0, runs on CPU (n_gpu_layers=0) -> 0 VRAM
     "embed": ("KimChen/bge-m3-GGUF", "bge-m3-q8_0.gguf"),
 }
