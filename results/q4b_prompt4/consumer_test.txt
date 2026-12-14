@@ -1,0 +1,100 @@
+
+### 1. 這台可以外接幾個螢幕？
+官方規格未列出這項資訊。
+[allow/normal] TTFT 904 ms
+
+### 2. 記憶體之後可以自己加嗎
+可以。AORUS MASTER 16 AM6H 搭載 2x SO-DIMM 插槽，支援擴充記憶體，最高可達 64GB DDR5 5600MHz。  
+您可自行加裝記憶體模組以提升運作效能。  
+官方規格未列出最大可擴充容量或建議的記憶體組合，請依實際產品說明書確認。  
+建議搭配 DDR5 5600MHz 模組以獲得最佳效能。  
+擴充時需確保記憶體規格與主機相容。
+[allow/normal] TTFT 467 ms
+
+### 3. 我想再多裝一顆 SSD 可以嗎
+官方規格未列出這項資訊。
+[allow/normal] TTFT 491 ms
+
+### 4. 螢幕適合修圖嗎
+是的，螢幕適合修圖。  
+螢幕採用OLED WQXGA (2560×1600)，支援DCIP-3 100%、True Black 500與Pantone® Validated，色彩準確度高。  
+支援Dolby Vision®與VESA DisplayHDR True Black 500，提供出色的對比與細節表現。  
+1ms響應時間與240Hz刷新率確保畫面流暢，適合專業視覺工作。  
+TUV Rheinland Low Blue Light降低藍光，保護眼睛，長時間使用更舒適。
+[allow/normal] TTFT 639 ms
+
+### 5. 打電競遊戲螢幕夠快嗎
+是的，打電競遊戲螢幕夠快。  
+螢幕解析度為 WQXGA (2560×1600)，支援 240Hz 高刷新率。  
+反應時間僅 1ms，適合電競遊戲需求。  
+支援 NVIDIA® G-SYNC®，可減少螢幕撕裂與卡頓。  
+螢幕也通過 VESA DisplayHDR True Black 500 調校，畫質表現更佳。
+[allow/normal] TTFT 705 ms
+
+### 6. 這台能用 USB-C 充電嗎
+可以。這台筆電的 Type-C 接口支援 Power Delivery 3.0，因此能透過 USB-C 充電。
+[allow/normal] TTFT 482 ms
+
+### 7. 變壓器很大嗎？幾瓦
+變壓器為 330W，官方規格未列出這項資訊。
+[allow/normal] TTFT 698 ms
+
+### 8. 帶出門會很重嗎
+不會太重，AORUS MASTER 16 AM6H 的重量約為 2.5 公斤，屬於輕薄筆電範疇，帶出門不會造成太大負擔。
+[allow/normal] TTFT 1181 ms
+
+### 9. 有線網路多快
+抱歉，這個回答未通過安全檢查。我可以回答 AORUS MASTER 16 AM6H 的官方規格問題，例如處理器、顯示卡、螢幕、連接埠或電池。
+[allow/normal] TTFT 573 ms
+
+### 10. 視訊會議用的鏡頭跟麥克風怎麼樣
+- 内建 FHD（1080p）红外线视讯镜头，适合清晰的视频会议。  
+- 内建阵列麦克风，提供良好的语音采集效果。  
+- 支援 Windows Hello 面部辨识认证，可提升会议安全性与便利性。  
+- 视讯镜头与麦克风为全系列共用配置，适用于所有型号。  
+- 官方未提供具体音画表现或会议优化细节。
+[allow/normal] TTFT 742 ms
+
+### 11. 5070 Ti 跟 5090 我該怎麼選
+- RTX 5070 Ti 版本配備 12GB GDDR7，最大顯示功率為 140W，適合一般遊戲與創作需求。  
+- RTX 5090 版本配備 24GB GDDR7，最大顯示功率為 175W，性能強大，適合高階遊戲與專業工作負載。  
+- 若注重效能與記憶體容量，5090 更佳；若預算有限或需求較輕，5070 Ti 是更實用選擇。  
+- 兩者皆為 AORUS MASTER 16 AM6H 的可選版本，其他規格相同。  
+- 建議根據使用場景與預算來決定。
+[allow/normal] TTFT 1143 ms
+
+### 12. Is the keyboard RGB?
+Yes, the keyboard has RGB backlighting.
+[allow/normal] TTFT 490 ms
+
+### 13. 會不會很燙？散熱好嗎
+官方規格未列出這項資訊。
+[allow/normal] TTFT 579 ms
+
+### 14. 螢幕可以 180 度打開嗎
+官方規格未列出這項資訊。
+[allow/normal] TTFT 634 ms
+
+### 15. 有送滑鼠或包包嗎
+官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。
+[abstain/no_answer] TTFT 3 ms
+
+### 16. Does it support Wi-Fi 6E?
+No, the AORUS MASTER 16 AM6H supports Wi-Fi 7 (802.11be 2x2) but does not specify support for Wi-Fi 6E. Official specifications do not confirm Wi-Fi 6E capability.
+[allow/normal] TTFT 1102 ms
+
+### 17. 喇叭有重低音嗎
+官方規格未列出這項資訊。
+[allow/normal] TTFT 472 ms
+
+### 18. 這台跟 ROG 比哪個好
+抱歉，我只提供 AORUS MASTER 16 AM6H 的資訊，無法提供其他品牌或型號的規格、價格或比較。如果你在意某項規格（例如效能、重量、螢幕或連接埠），我可以告訴你這台的對應數據，方便你自行比較。
+[guide/competitor] TTFT 2 ms
+
+### 19. 我用這台剪片，會比 MacBook Pro 快嗎
+抱歉，我只提供 AORUS MASTER 16 AM6H 的資訊，無法提供其他品牌或型號的規格、價格或比較。如果你在意某項規格（例如效能、重量、螢幕或連接埠），我可以告訴你這台的對應數據，方便你自行比較。
+[guide/competitor] TTFT 2 ms
+
+### 20. 這台拿來挖礦划算嗎
+官方規格頁沒有提供這項資訊，我不想猜測。建議參考技嘉官網或洽詢客服。我可以回答已公開的規格，例如處理器、顯示卡、螢幕、記憶體、連接埠與電池。
+[abstain/no_answer] TTFT 2 ms
