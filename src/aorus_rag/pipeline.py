@@ -132,7 +132,7 @@ class Pipeline:
 
         # Stage 3 ---------------------------------------------------------
         canary = new_canary()
-        messages, system, context = build_messages(query, sr.hits, canary, dec.mode)
+        messages, system, context = build_messages(query, sr.hits, canary, dec.mode, lang)
         AuditLog.stage(rec, "generation_guard", "sources_only", reason=f"mode={dec.mode}", n_sources=len(sr.hits))
 
         # Stage 4 (wrapping the stream) -------------------------------------
